@@ -1,0 +1,1001 @@
+Order_ID,Customer_ID,Order_Date,Product_Category,Order_Value,Payment_Status,Inventory_Status,Processing_Date,Dispatch_Date,Expected_Delivery_Date,Actual_Delivery_Date,Order_Status,Cancellation_Status,Delivery_Status,Support_Enquiry,Customer_Returning_Status
+QC-00001,CUST-0328,2026-01-02,Electronics,152.28,Paid,Available,2026-01-03,2026-01-04,2026-01-08,2026-01-09,Delivered,No,Late,No,No
+QC-00002,CUST-0229,2026-03-10,Electronics,134.11,Paid,Available,2026-03-12,2026-03-13,2026-03-18,2026-03-18,Delivered,No,On Time,Yes,No
+QC-00003,CUST-0587,2026-02-10,Everyday Products,240.54,Paid,Available,2026-02-12,2026-02-13,2026-02-16,2026-02-16,Delivered,No,On Time,No,No
+QC-00004,CUST-0770,2026-06-07,Everyday Products,68.36,Pending,Available,2026-06-08,2026-06-09,2026-06-13,2026-06-15,Delivered,No,Late,Yes,No
+QC-00005,CUST-0246,2026-05-23,Everyday Products,116.09,Paid,Available,2026-05-27,2026-05-27,2026-05-31,2026-05-31,Delivered,No,On Time,No,No
+QC-00006,CUST-0629,2026-04-19,Electronics,189.07,Paid,Available,2026-04-21,2026-04-22,2026-04-27,2026-04-28,Delivered,No,Late,No,No
+QC-00007,CUST-0114,2026-03-25,Electronics,170.46,Paid,Available,2026-03-27,2026-03-28,2026-04-01,2026-04-01,Delivered,No,On Time,No,No
+QC-00008,CUST-0101,2026-06-21,Home Appliances,74.5,Paid,Available,2026-06-22,2026-06-23,2026-06-27,2026-06-27,Delivered,No,On Time,No,No
+QC-00009,CUST-0012,2026-05-18,Everyday Products,95.2,Failed,Limited,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00010,CUST-0696,2026-04-04,Everyday Products,35.38,Paid,Available,2026-04-08,2026-04-10,2026-04-14,2026-04-16,Delivered,No,Late,No,No
+QC-00011,CUST-0216,2026-04-27,Home Appliances,76.59,Paid,Available,2026-04-29,2026-04-30,2026-05-04,2026-05-04,Delivered,No,On Time,No,No
+QC-00012,CUST-0258,2026-02-06,Everyday Products,121.21,Paid,Available,2026-02-07,2026-02-08,2026-02-11,2026-02-11,Delivered,No,On Time,Yes,No
+QC-00013,CUST-0366,2026-01-10,Home Appliances,55.12,Pending,Limited,2026-01-13,2026-01-14,2026-01-17,2026-01-17,Delivered,No,On Time,No,Yes
+QC-00014,CUST-0764,2026-02-15,Everyday Products,87.73,Paid,Available,2026-02-17,2026-02-18,2026-02-21,2026-02-21,Delivered,No,On Time,No,No
+QC-00015,CUST-0092,2026-02-09,Electronics,112.83,Paid,Limited,2026-02-10,2026-02-11,2026-02-14,2026-02-14,Delivered,No,On Time,No,No
+QC-00016,CUST-0295,2026-01-09,Home Appliances,140.23,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00017,CUST-0145,2026-06-13,Everyday Products,197.33,Paid,Available,2026-06-15,2026-06-16,2026-06-18,2026-06-18,Delivered,No,On Time,No,No
+QC-00018,CUST-0026,2026-01-05,Home Appliances,56.39,Paid,Available,2026-01-07,2026-01-08,2026-01-14,2026-01-14,Delivered,No,On Time,No,No
+QC-00019,CUST-0373,2026-02-16,Home Appliances,67.96,Paid,Available,2026-02-19,2026-02-21,2026-02-23,2026-02-23,Delivered,No,On Time,No,No
+QC-00020,CUST-0433,2026-03-01,Everyday Products,66.67,Paid,Available,2026-03-02,2026-03-02,2026-03-08,2026-03-08,Delivered,No,On Time,Yes,Yes
+QC-00021,CUST-0409,2026-06-11,Electronics,165.08,Pending,Available,2026-06-14,2026-06-15,2026-06-18,2026-06-20,Delivered,No,Late,Yes,No
+QC-00022,CUST-0120,2026-01-20,Everyday Products,84.87,Paid,Available,2026-01-22,2026-01-23,2026-01-26,2026-01-26,Delivered,No,On Time,No,No
+QC-00023,CUST-0519,2026-02-22,Everyday Products,89.44,Paid,Available,2026-02-26,2026-02-26,2026-03-01,2026-03-01,Delivered,No,On Time,No,No
+QC-00024,CUST-0408,2026-04-18,Everyday Products,103.02,Paid,Available,2026-04-21,2026-04-21,2026-04-24,2026-04-24,Delivered,No,On Time,No,No
+QC-00025,CUST-0431,2026-03-18,Home Appliances,38.03,Paid,Available,2026-03-20,2026-03-21,2026-03-26,2026-03-26,Delivered,No,On Time,No,No
+QC-00026,CUST-0526,2026-02-05,Everyday Products,82.62,Paid,Available,2026-02-09,2026-02-10,2026-02-13,2026-02-14,Delivered,No,Late,No,No
+QC-00027,CUST-0590,2026-03-30,Electronics,157.96,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00028,CUST-0133,2026-06-07,Fashion,143.12,Paid,Available,2026-06-09,2026-06-10,2026-06-13,2026-06-13,Delivered,No,On Time,No,No
+QC-00029,CUST-0722,2026-04-16,Electronics,127.07,Paid,Available,2026-04-17,2026-04-18,2026-04-20,2026-04-20,Delivered,No,On Time,No,No
+QC-00030,CUST-0735,2026-05-30,Electronics,82.79,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00031,CUST-0482,2026-01-05,Everyday Products,56.16,Paid,Available,2026-01-07,2026-01-08,2026-01-11,2026-01-11,Delivered,No,On Time,No,No
+QC-00032,CUST-0494,2026-05-26,Fashion,81.33,Paid,Available,2026-05-29,2026-05-30,2026-06-01,2026-06-03,Delivered,No,Late,No,No
+QC-00033,CUST-0125,2026-04-20,Fashion,58.73,Paid,Available,2026-04-22,2026-04-23,2026-04-27,2026-04-27,Delivered,No,On Time,No,No
+QC-00034,CUST-0732,2026-01-06,Everyday Products,120.18,Paid,Limited,2026-01-08,2026-01-08,2026-01-10,2026-01-11,Delivered,No,Late,No,No
+QC-00035,CUST-0574,2026-02-26,Home Appliances,91.69,Paid,Available,2026-03-01,2026-03-02,2026-03-04,2026-03-04,Delivered,No,On Time,No,No
+QC-00036,CUST-0686,2026-06-25,Everyday Products,76.62,Paid,Available,2026-06-26,2026-06-27,2026-07-01,2026-07-04,Delivered,No,Late,No,No
+QC-00037,CUST-0562,2026-03-12,Home Appliances,138.7,Paid,Available,2026-03-15,2026-03-16,2026-03-19,2026-03-19,Delivered,No,On Time,Yes,No
+QC-00038,CUST-0412,2026-01-09,Everyday Products,57.7,Paid,Available,2026-01-12,2026-01-13,2026-01-17,2026-01-17,Delivered,No,On Time,No,No
+QC-00039,CUST-0276,2026-02-15,Everyday Products,70.54,Paid,Limited,2026-02-18,2026-02-19,2026-02-22,2026-02-22,Delivered,No,On Time,Yes,No
+QC-00040,CUST-0034,2026-04-07,Electronics,80.13,Paid,Available,2026-04-08,2026-04-08,2026-04-11,2026-04-11,Delivered,No,On Time,No,No
+QC-00041,CUST-0672,2026-01-12,Fashion,53.75,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00042,CUST-0536,2026-06-05,Everyday Products,44.38,Paid,Available,2026-06-06,2026-06-08,2026-06-11,2026-06-12,Delivered,No,Late,No,No
+QC-00043,CUST-0205,2026-05-07,Everyday Products,87.36,Paid,Limited,2026-05-09,2026-05-09,2026-05-12,2026-05-12,Delivered,No,On Time,No,No
+QC-00044,CUST-0710,2026-03-14,Home Appliances,109.43,Paid,Available,2026-03-15,2026-03-15,2026-03-19,2026-03-19,Delivered,No,On Time,No,Yes
+QC-00045,CUST-0478,2026-03-06,Everyday Products,59.0,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00046,CUST-0445,2026-03-08,Everyday Products,35.73,Paid,Available,2026-03-10,2026-03-12,2026-03-16,2026-03-17,Delivered,No,Late,No,Yes
+QC-00047,CUST-0298,2026-06-25,Electronics,82.01,Paid,Available,2026-06-27,2026-06-28,2026-07-02,2026-07-05,Delivered,No,Late,No,No
+QC-00048,CUST-0469,2026-05-05,Home Appliances,122.85,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00049,CUST-0449,2026-06-03,Electronics,290.67,Paid,Available,2026-06-04,2026-06-05,2026-06-09,2026-06-12,Delivered,No,Late,No,No
+QC-00050,CUST-0464,2026-01-27,Home Appliances,128.63,Paid,Available,2026-01-30,2026-02-01,2026-02-03,2026-02-04,Delivered,No,Late,No,No
+QC-00051,CUST-0436,2026-01-27,Fashion,38.06,Paid,Available,2026-01-29,2026-01-31,2026-02-04,2026-02-06,Delivered,No,Late,No,Yes
+QC-00052,CUST-0665,2026-02-05,Everyday Products,53.03,Paid,Limited,2026-02-08,2026-02-09,2026-02-14,2026-02-17,Delivered,No,Late,No,No
+QC-00053,CUST-0511,2026-02-25,Home Appliances,44.35,Paid,Available,2026-02-27,2026-03-01,2026-03-03,2026-03-03,Delivered,No,On Time,No,No
+QC-00054,CUST-0099,2026-01-24,Home Appliances,31.65,Paid,Available,2026-01-27,2026-01-28,2026-01-30,2026-01-30,Delivered,No,On Time,No,No
+QC-00055,CUST-0766,2026-01-08,Fashion,58.76,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00056,CUST-0150,2026-06-28,Everyday Products,55.02,Paid,Available,2026-06-29,2026-06-30,2026-07-04,2026-07-05,Delivered,No,Late,No,No
+QC-00057,CUST-0015,2026-02-05,Everyday Products,207.82,Paid,Available,2026-02-07,2026-02-07,2026-02-10,2026-02-10,Delivered,No,On Time,No,No
+QC-00058,CUST-0001,2026-04-01,Electronics,148.93,Paid,Available,2026-04-03,2026-04-05,2026-04-10,2026-04-10,Delivered,No,On Time,No,No
+QC-00059,CUST-0595,2026-03-25,Everyday Products,47.53,Paid,Available,2026-03-27,2026-03-28,2026-04-01,2026-04-04,Delivered,No,Late,No,No
+QC-00060,CUST-0625,2026-06-18,Electronics,155.3,Paid,Available,2026-06-21,2026-06-22,2026-06-27,2026-06-27,Delivered,No,On Time,No,No
+QC-00061,CUST-0254,2026-02-27,Fashion,122.96,Pending,Available,2026-02-28,2026-03-01,2026-03-03,2026-03-04,Delivered,No,Late,No,No
+QC-00062,CUST-0636,2026-04-28,Electronics,439.17,Paid,Available,2026-04-29,2026-04-30,2026-05-02,2026-05-02,Delivered,No,On Time,No,Yes
+QC-00063,CUST-0275,2026-06-26,Electronics,160.0,Paid,Limited,2026-06-28,2026-06-29,2026-07-03,2026-07-03,Delivered,No,On Time,No,Yes
+QC-00064,CUST-0159,2026-06-27,Home Appliances,196.52,Paid,Available,2026-06-28,2026-06-29,2026-07-01,2026-07-02,Delivered,No,Late,No,No
+QC-00065,CUST-0321,2026-03-30,Electronics,297.46,Paid,Available,2026-03-31,2026-03-31,2026-04-03,2026-04-03,Delivered,No,On Time,Yes,No
+QC-00066,CUST-0707,2026-01-07,Everyday Products,85.37,Paid,Available,2026-01-09,2026-01-10,2026-01-15,2026-01-18,Delivered,No,Late,Yes,No
+QC-00067,CUST-0485,2026-06-14,Fashion,201.04,Paid,Limited,2026-06-17,2026-06-18,2026-06-23,2026-06-23,Delivered,No,On Time,No,Yes
+QC-00068,CUST-0710,2026-01-03,Fashion,45.5,Paid,Limited,2026-01-05,2026-01-06,2026-01-09,2026-01-09,Delivered,No,On Time,No,No
+QC-00069,CUST-0087,2026-05-26,Home Appliances,75.6,Paid,Available,2026-05-29,2026-05-30,2026-06-03,2026-06-03,Delivered,No,On Time,No,No
+QC-00070,CUST-0685,2026-04-18,Everyday Products,169.75,Paid,Available,2026-04-21,2026-04-23,2026-04-27,2026-04-29,Delivered,No,Late,No,Yes
+QC-00071,CUST-0139,2026-05-24,Fashion,55.21,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00072,CUST-0400,2026-03-21,Home Appliances,158.65,Paid,Limited,2026-03-22,2026-03-23,2026-03-27,2026-03-27,Delivered,No,On Time,No,No
+QC-00073,CUST-0533,2026-01-04,Fashion,87.96,Pending,Available,2026-01-06,2026-01-07,2026-01-09,2026-01-09,Delivered,No,On Time,No,No
+QC-00074,CUST-0386,2026-01-07,Fashion,283.54,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00075,CUST-0109,2026-05-28,Electronics,90.28,Paid,Available,2026-05-29,2026-05-29,2026-06-01,2026-06-01,Delivered,No,On Time,Yes,No
+QC-00076,CUST-0076,2026-06-10,Everyday Products,70.31,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00077,CUST-0356,2026-04-17,Electronics,175.03,Paid,Available,2026-04-20,2026-04-20,2026-04-22,2026-04-22,Delivered,No,On Time,No,No
+QC-00078,CUST-0027,2026-02-05,Home Appliances,212.76,Paid,Available,2026-02-07,2026-02-08,2026-02-12,2026-02-13,Delivered,No,Late,No,No
+QC-00079,CUST-0523,2026-06-16,Electronics,84.72,Paid,Available,2026-06-19,2026-06-20,2026-06-22,2026-06-22,Delivered,No,On Time,No,No
+QC-00080,CUST-0336,2026-01-12,Everyday Products,53.51,Failed,Available,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00081,CUST-0461,2026-03-14,Home Appliances,22.41,Paid,Available,2026-03-16,2026-03-17,2026-03-20,2026-03-20,Delivered,No,On Time,No,No
+QC-00082,CUST-0125,2026-02-24,Home Appliances,68.52,Paid,Available,2026-02-25,2026-02-25,2026-02-28,2026-03-01,Delivered,No,Late,No,Yes
+QC-00083,CUST-0478,2026-03-16,Everyday Products,93.12,Paid,Available,2026-03-17,2026-03-18,2026-03-21,2026-03-21,Delivered,No,On Time,No,No
+QC-00084,CUST-0158,2026-03-11,Fashion,111.46,Paid,Available,2026-03-14,2026-03-15,2026-03-19,2026-03-19,Delivered,No,On Time,No,No
+QC-00085,CUST-0445,2026-04-17,Fashion,72.29,Pending,Available,2026-04-19,2026-04-19,2026-04-21,2026-04-21,Delivered,No,On Time,No,No
+QC-00086,CUST-0470,2026-04-08,Home Appliances,92.57,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00087,CUST-0695,2026-02-19,Fashion,218.16,Paid,Available,2026-02-22,2026-02-23,2026-02-27,2026-02-27,Delivered,No,On Time,No,No
+QC-00088,CUST-0561,2026-06-02,Electronics,205.63,Paid,Available,2026-06-05,2026-06-06,2026-06-09,2026-06-10,Delivered,No,Late,Yes,No
+QC-00089,CUST-0035,2026-03-31,Everyday Products,38.97,Failed,Limited,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00090,CUST-0663,2026-06-02,Fashion,68.8,Pending,Available,2026-06-04,2026-06-04,2026-06-07,2026-06-08,Delivered,No,Late,Yes,Yes
+QC-00091,CUST-0047,2026-05-25,Fashion,242.28,Paid,Available,2026-05-28,2026-05-30,2026-06-03,2026-06-03,Delivered,No,On Time,Yes,No
+QC-00092,CUST-0463,2026-03-19,Electronics,193.31,Paid,Available,2026-03-20,2026-03-22,2026-03-27,2026-03-27,Delivered,No,On Time,No,Yes
+QC-00093,CUST-0496,2026-06-24,Fashion,77.88,Paid,Available,2026-06-25,2026-06-25,2026-06-29,2026-06-29,Delivered,No,On Time,No,Yes
+QC-00094,CUST-0133,2026-01-04,Electronics,253.97,Paid,Available,2026-01-06,2026-01-07,2026-01-10,2026-01-11,Delivered,No,Late,No,No
+QC-00095,CUST-0530,2026-01-01,Fashion,69.35,Paid,Available,2026-01-03,2026-01-04,2026-01-08,2026-01-08,Delivered,No,On Time,No,No
+QC-00096,CUST-0165,2026-03-05,Fashion,106.53,Pending,Available,2026-03-07,2026-03-07,2026-03-10,2026-03-12,Delivered,No,Late,No,Yes
+QC-00097,CUST-0400,2026-03-05,Fashion,75.79,Paid,Available,2026-03-09,2026-03-10,2026-03-14,2026-03-14,Delivered,No,On Time,No,No
+QC-00098,CUST-0436,2026-01-05,Home Appliances,90.55,Paid,Available,2026-01-08,2026-01-08,2026-01-13,2026-01-13,Delivered,No,On Time,No,No
+QC-00099,CUST-0081,2026-01-16,Everyday Products,67.58,Paid,Available,2026-01-18,2026-01-19,2026-01-22,2026-01-24,Delivered,No,Late,No,No
+QC-00100,CUST-0353,2026-02-07,Everyday Products,128.18,Paid,Limited,2026-02-10,2026-02-11,2026-02-15,2026-02-16,Delivered,No,Late,No,No
+QC-00101,CUST-0270,2026-02-21,Fashion,127.07,Paid,Available,2026-02-24,2026-02-25,2026-02-27,2026-02-27,Delivered,No,On Time,No,No
+QC-00102,CUST-0510,2026-05-11,Everyday Products,110.37,Paid,Available,2026-05-13,2026-05-15,2026-05-19,2026-05-19,Delivered,No,On Time,No,No
+QC-00103,CUST-0295,2026-02-20,Everyday Products,302.77,Paid,Available,2026-02-21,2026-02-22,2026-02-25,2026-02-25,Delivered,No,On Time,No,No
+QC-00104,CUST-0182,2026-05-02,Everyday Products,161.94,Paid,Available,2026-05-04,2026-05-05,2026-05-10,2026-05-10,Delivered,No,On Time,No,No
+QC-00105,CUST-0532,2026-06-11,Home Appliances,107.15,Paid,Available,2026-06-12,2026-06-13,2026-06-18,2026-06-18,Delivered,No,On Time,No,No
+QC-00106,CUST-0456,2026-06-11,Everyday Products,28.39,Pending,Available,2026-06-13,2026-06-13,2026-06-15,2026-06-15,Delivered,No,On Time,No,No
+QC-00107,CUST-0538,2026-05-07,Electronics,51.4,Paid,Limited,2026-05-08,2026-05-10,2026-05-15,2026-05-15,Delivered,No,On Time,No,No
+QC-00108,CUST-0097,2026-02-22,Home Appliances,38.03,Pending,Available,2026-02-25,2026-02-26,2026-03-01,2026-03-01,Delivered,No,On Time,No,No
+QC-00109,CUST-0237,2026-06-05,Fashion,60.07,Paid,Available,2026-06-07,2026-06-08,2026-06-10,2026-06-13,Delivered,No,Late,No,Yes
+QC-00110,CUST-0096,2026-06-17,Electronics,360.37,Paid,Available,2026-06-19,2026-06-20,2026-06-23,2026-06-23,Delivered,No,On Time,Yes,No
+QC-00111,CUST-0662,2026-04-29,Everyday Products,145.85,Paid,Available,2026-04-30,2026-05-01,2026-05-06,2026-05-09,Delivered,No,Late,No,No
+QC-00112,CUST-0687,2026-05-04,Home Appliances,61.62,Paid,Limited,2026-05-07,2026-05-07,2026-05-11,2026-05-11,Delivered,No,On Time,Yes,No
+QC-00113,CUST-0028,2026-02-25,Fashion,75.4,Paid,Available,2026-02-27,2026-02-28,2026-03-02,2026-03-02,Delivered,No,On Time,No,No
+QC-00114,CUST-0161,2026-05-23,Home Appliances,233.06,Paid,Available,2026-05-25,2026-05-26,2026-05-31,2026-05-31,Delivered,No,On Time,No,No
+QC-00115,CUST-0576,2026-02-17,Home Appliances,77.01,Paid,Available,2026-02-19,2026-02-20,2026-02-26,2026-02-26,Delivered,No,On Time,No,Yes
+QC-00116,CUST-0734,2026-05-01,Fashion,24.22,Paid,Limited,2026-05-03,2026-05-03,2026-05-06,2026-05-06,Delivered,No,On Time,No,No
+QC-00117,CUST-0570,2026-01-16,Home Appliances,53.88,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00118,CUST-0584,2026-03-09,Fashion,147.72,Paid,Available,2026-03-10,2026-03-11,2026-03-16,2026-03-16,Delivered,No,On Time,No,No
+QC-00119,CUST-0577,2026-06-25,Home Appliances,124.59,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00120,CUST-0687,2026-03-17,Home Appliances,47.43,Paid,Available,2026-03-18,2026-03-19,2026-03-21,2026-03-21,Delivered,No,On Time,No,No
+QC-00121,CUST-0104,2026-06-24,Fashion,39.04,Pending,Available,2026-06-26,2026-06-28,2026-07-02,2026-07-03,Delivered,No,Late,No,No
+QC-00122,CUST-0099,2026-06-09,Home Appliances,89.73,Paid,Available,2026-06-10,2026-06-11,2026-06-15,2026-06-17,Delivered,No,Late,No,Yes
+QC-00123,CUST-0176,2026-01-27,Everyday Products,38.16,Paid,Available,2026-01-28,2026-01-30,2026-02-03,2026-02-03,Delivered,No,On Time,No,No
+QC-00124,CUST-0701,2026-04-10,Electronics,202.89,Paid,Available,2026-04-13,2026-04-14,2026-04-17,2026-04-17,Delivered,No,On Time,No,No
+QC-00125,CUST-0778,2026-04-12,Electronics,138.96,Paid,Available,2026-04-15,2026-04-16,2026-04-20,2026-04-20,Delivered,No,On Time,Yes,No
+QC-00126,CUST-0740,2026-03-30,Home Appliances,200.3,Paid,Available,2026-04-01,2026-04-02,2026-04-07,2026-04-07,Delivered,No,On Time,No,Yes
+QC-00127,CUST-0662,2026-04-15,Fashion,317.33,Paid,Available,2026-04-17,2026-04-18,2026-04-23,2026-04-25,Delivered,No,Late,No,Yes
+QC-00128,CUST-0519,2026-01-30,Electronics,246.79,Paid,Available,2026-02-02,2026-02-02,2026-02-06,2026-02-06,Delivered,No,On Time,No,No
+QC-00129,CUST-0066,2026-06-15,Home Appliances,192.35,Paid,Limited,2026-06-18,2026-06-20,2026-06-25,2026-06-26,Delivered,No,Late,No,No
+QC-00130,CUST-0323,2026-03-26,Home Appliances,42.87,Paid,Available,2026-03-28,2026-03-29,2026-04-04,2026-04-05,Delivered,No,Late,No,No
+QC-00131,CUST-0268,2026-06-01,Fashion,118.32,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00132,CUST-0065,2026-05-22,Home Appliances,38.35,Paid,Available,2026-05-24,2026-05-25,2026-05-30,2026-05-30,Delivered,No,On Time,No,No
+QC-00133,CUST-0422,2026-02-05,Electronics,390.83,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00134,CUST-0425,2026-02-21,Home Appliances,73.27,Paid,Available,2026-02-23,2026-02-24,2026-03-01,2026-03-01,Delivered,No,On Time,No,Yes
+QC-00135,CUST-0059,2026-05-30,Electronics,188.47,Paid,Available,2026-06-02,2026-06-04,2026-06-07,2026-06-10,Delivered,No,Late,No,No
+QC-00136,CUST-0241,2026-01-28,Electronics,262.63,Paid,Available,2026-01-30,2026-01-31,2026-02-03,2026-02-03,Delivered,No,On Time,No,No
+QC-00137,CUST-0318,2026-01-26,Electronics,140.2,Paid,Available,2026-01-29,2026-01-30,2026-02-03,2026-02-03,Delivered,No,On Time,No,Yes
+QC-00138,CUST-0097,2026-01-13,Electronics,98.82,Paid,Available,2026-01-15,2026-01-15,2026-01-20,2026-01-20,Delivered,No,On Time,No,No
+QC-00139,CUST-0323,2026-04-27,Home Appliances,60.87,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00140,CUST-0622,2026-06-24,Everyday Products,315.57,Paid,Available,2026-06-26,2026-06-27,2026-07-01,2026-07-01,Delivered,No,On Time,No,No
+QC-00141,CUST-0414,2026-03-20,Electronics,155.01,Paid,Available,2026-03-22,2026-03-23,2026-03-29,2026-03-29,Delivered,No,On Time,No,Yes
+QC-00142,CUST-0623,2026-03-26,Home Appliances,47.15,Paid,Available,2026-03-30,2026-03-30,2026-04-03,2026-04-03,Delivered,No,On Time,No,Yes
+QC-00143,CUST-0609,2026-02-15,Fashion,86.02,Paid,Available,2026-02-16,2026-02-17,2026-02-22,2026-02-22,Delivered,No,On Time,No,No
+QC-00144,CUST-0693,2026-04-09,Everyday Products,133.13,Paid,Limited,2026-04-10,2026-04-11,2026-04-17,2026-04-17,Delivered,No,On Time,No,No
+QC-00145,CUST-0703,2026-01-10,Electronics,215.29,Paid,Available,2026-01-12,2026-01-14,2026-01-18,2026-01-21,Delivered,No,Late,No,Yes
+QC-00146,CUST-0514,2026-05-20,Home Appliances,34.09,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00147,CUST-0365,2026-03-20,Home Appliances,16.61,Paid,Limited,2026-03-22,2026-03-22,2026-03-25,2026-03-25,Delivered,No,On Time,Yes,No
+QC-00148,CUST-0754,2026-05-23,Electronics,60.01,Paid,Available,2026-05-26,2026-05-26,2026-05-29,2026-05-29,Delivered,No,On Time,No,No
+QC-00149,CUST-0025,2026-03-31,Everyday Products,52.58,Paid,Available,2026-04-03,2026-04-04,2026-04-07,2026-04-07,Delivered,No,On Time,No,No
+QC-00150,CUST-0712,2026-02-02,Home Appliances,129.85,Paid,Available,2026-02-05,2026-02-07,2026-02-12,2026-02-12,Delivered,No,On Time,No,No
+QC-00151,CUST-0297,2026-05-13,Home Appliances,56.14,Paid,Available,2026-05-15,2026-05-16,2026-05-21,2026-05-21,Delivered,No,On Time,No,No
+QC-00152,CUST-0427,2026-05-20,Electronics,122.06,Paid,Limited,2026-05-21,2026-05-21,2026-05-25,2026-05-25,Delivered,No,On Time,Yes,No
+QC-00153,CUST-0600,2026-05-02,Home Appliances,152.41,Paid,Available,2026-05-06,2026-05-08,2026-05-13,2026-05-16,Delivered,No,Late,No,No
+QC-00154,CUST-0556,2026-01-11,Electronics,123.78,Paid,Available,2026-01-12,2026-01-13,2026-01-16,2026-01-16,Delivered,No,On Time,No,No
+QC-00155,CUST-0203,2026-04-19,Home Appliances,87.25,Paid,Available,2026-04-23,2026-04-24,2026-04-28,2026-04-28,Delivered,No,On Time,No,Yes
+QC-00156,CUST-0739,2026-06-22,Electronics,467.99,Paid,Available,2026-06-24,2026-06-24,2026-06-28,2026-06-28,Delivered,No,On Time,No,No
+QC-00157,CUST-0167,2026-01-09,Electronics,160.44,Paid,Available,2026-01-10,2026-01-11,2026-01-13,2026-01-15,Delivered,No,Late,Yes,No
+QC-00158,CUST-0122,2026-01-23,Electronics,165.08,Pending,Available,2026-01-27,2026-01-27,2026-01-29,2026-01-29,Delivered,No,On Time,Yes,No
+QC-00159,CUST-0129,2026-02-14,Electronics,172.65,Paid,Available,2026-02-15,2026-02-16,2026-02-19,2026-02-19,Delivered,No,On Time,No,No
+QC-00160,CUST-0672,2026-04-18,Home Appliances,29.42,Pending,Limited,2026-04-20,2026-04-21,2026-04-24,2026-04-25,Delivered,No,Late,No,Yes
+QC-00161,CUST-0030,2026-03-04,Home Appliances,28.8,Paid,Available,2026-03-06,2026-03-07,2026-03-09,2026-03-09,Delivered,No,On Time,No,Yes
+QC-00162,CUST-0593,2026-06-17,Everyday Products,107.98,Paid,Available,2026-06-18,2026-06-19,2026-06-23,2026-06-23,Delivered,No,On Time,No,Yes
+QC-00163,CUST-0365,2026-03-23,Fashion,81.19,Paid,Available,2026-03-26,2026-03-28,2026-04-02,2026-04-02,Delivered,No,On Time,Yes,No
+QC-00164,CUST-0394,2026-01-12,Everyday Products,115.16,Paid,Available,2026-01-14,2026-01-15,2026-01-18,2026-01-18,Delivered,No,On Time,No,No
+QC-00165,CUST-0246,2026-02-28,Everyday Products,84.56,Paid,Available,2026-03-01,2026-03-02,2026-03-08,2026-03-11,Delivered,No,Late,No,No
+QC-00166,CUST-0679,2026-02-04,Everyday Products,57.77,Paid,Available,2026-02-07,2026-02-08,2026-02-13,2026-02-13,Delivered,No,On Time,No,No
+QC-00167,CUST-0129,2026-01-09,Fashion,141.57,Paid,Available,2026-01-13,2026-01-14,2026-01-19,2026-01-20,Delivered,No,Late,No,No
+QC-00168,CUST-0556,2026-03-12,Fashion,42.31,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00169,CUST-0678,2026-06-07,Electronics,143.5,Paid,Available,2026-06-08,2026-06-08,2026-06-12,2026-06-12,Delivered,No,On Time,No,No
+QC-00170,CUST-0262,2026-02-19,Everyday Products,33.52,Paid,Available,2026-02-20,2026-02-21,2026-02-23,2026-02-25,Delivered,No,Late,No,Yes
+QC-00171,CUST-0017,2026-05-10,Fashion,115.86,Paid,Limited,2026-05-13,2026-05-13,2026-05-18,2026-05-18,Delivered,No,On Time,No,Yes
+QC-00172,CUST-0428,2026-06-18,Home Appliances,59.41,Paid,Limited,2026-06-20,2026-06-20,2026-06-25,2026-06-25,Delivered,No,On Time,No,No
+QC-00173,CUST-0323,2026-01-16,Home Appliances,21.75,Paid,Available,2026-01-18,2026-01-20,2026-01-23,2026-01-23,Delivered,No,On Time,No,No
+QC-00174,CUST-0642,2026-05-17,Fashion,42.17,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00175,CUST-0184,2026-02-21,Electronics,105.25,Paid,Available,2026-02-25,2026-02-26,2026-03-03,2026-03-03,Delivered,No,On Time,No,No
+QC-00176,CUST-0666,2026-04-02,Electronics,114.56,Paid,Available,2026-04-03,2026-04-03,2026-04-06,2026-04-06,Delivered,No,On Time,No,No
+QC-00177,CUST-0349,2026-02-27,Home Appliances,62.27,Paid,Available,2026-03-01,2026-03-02,2026-03-07,2026-03-07,Delivered,No,On Time,No,No
+QC-00178,CUST-0058,2026-02-14,Home Appliances,92.37,Paid,Available,2026-02-17,2026-02-18,2026-02-24,2026-02-27,Delivered,No,Late,No,Yes
+QC-00179,CUST-0643,2026-02-23,Electronics,127.57,Paid,Available,2026-02-25,2026-02-26,2026-02-28,2026-02-28,Delivered,No,On Time,No,No
+QC-00180,CUST-0482,2026-06-27,Fashion,162.8,Paid,Available,2026-06-30,2026-07-01,2026-07-05,2026-07-05,Delivered,No,On Time,No,No
+QC-00181,CUST-0228,2026-02-19,Electronics,87.35,Paid,Available,2026-02-22,2026-02-23,2026-02-26,2026-03-01,Delivered,No,Late,No,No
+QC-00182,CUST-0764,2026-01-25,Fashion,157.29,Pending,Available,2026-01-26,2026-01-26,2026-01-31,2026-01-31,Delivered,No,On Time,No,No
+QC-00183,CUST-0725,2026-03-30,Everyday Products,155.03,Paid,Available,2026-04-01,2026-04-02,2026-04-06,2026-04-06,Delivered,No,On Time,No,No
+QC-00184,CUST-0239,2026-05-15,Home Appliances,109.88,Paid,Available,2026-05-17,2026-05-18,2026-05-23,2026-05-23,Delivered,No,On Time,No,No
+QC-00185,CUST-0352,2026-04-09,Home Appliances,38.25,Paid,Available,2026-04-12,2026-04-13,2026-04-16,2026-04-16,Delivered,No,On Time,Yes,No
+QC-00186,CUST-0384,2026-04-20,Fashion,71.51,Paid,Available,2026-04-21,2026-04-22,2026-04-26,2026-04-26,Delivered,No,On Time,Yes,Yes
+QC-00187,CUST-0471,2026-03-21,Home Appliances,142.55,Paid,Available,2026-03-22,2026-03-23,2026-03-27,2026-03-29,Delivered,No,Late,No,Yes
+QC-00188,CUST-0562,2026-04-18,Everyday Products,46.68,Paid,Available,2026-04-19,2026-04-20,2026-04-22,2026-04-22,Delivered,No,On Time,No,No
+QC-00189,CUST-0690,2026-05-26,Everyday Products,122.21,Paid,Available,2026-05-30,2026-05-31,2026-06-04,2026-06-05,Delivered,No,Late,No,Yes
+QC-00190,CUST-0193,2026-06-01,Home Appliances,254.68,Paid,Available,2026-06-05,2026-06-05,2026-06-10,2026-06-10,Delivered,No,On Time,No,Yes
+QC-00191,CUST-0644,2026-02-23,Fashion,83.42,Paid,Available,2026-02-25,2026-02-26,2026-02-28,2026-02-28,Delivered,No,On Time,No,No
+QC-00192,CUST-0158,2026-04-05,Everyday Products,148.61,Paid,Available,2026-04-08,2026-04-09,2026-04-12,2026-04-13,Delivered,No,Late,No,Yes
+QC-00193,CUST-0363,2026-06-08,Everyday Products,112.31,Paid,Limited,2026-06-12,2026-06-13,2026-06-17,2026-06-18,Delivered,No,Late,No,No
+QC-00194,CUST-0655,2026-03-05,Everyday Products,115.16,Paid,Limited,2026-03-06,2026-03-06,2026-03-09,2026-03-09,Delivered,No,On Time,No,No
+QC-00195,CUST-0087,2026-05-11,Fashion,56.38,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00196,CUST-0382,2026-01-28,Home Appliances,125.69,Paid,Available,2026-02-01,2026-02-02,2026-02-05,2026-02-05,Delivered,No,On Time,No,No
+QC-00197,CUST-0758,2026-02-12,Home Appliances,145.66,Paid,Limited,2026-02-14,2026-02-15,2026-02-19,2026-02-19,Delivered,No,On Time,No,No
+QC-00198,CUST-0019,2026-05-01,Electronics,81.51,Paid,Available,2026-05-05,2026-05-07,2026-05-10,2026-05-15,Delivered,No,Late,No,No
+QC-00199,CUST-0713,2026-06-19,Fashion,80.36,Paid,Available,2026-06-20,2026-06-21,2026-06-26,2026-06-26,Delivered,No,On Time,No,Yes
+QC-00200,CUST-0403,2026-04-12,Home Appliances,57.79,Paid,Limited,2026-04-14,2026-04-15,2026-04-21,2026-04-24,Delivered,No,Late,No,No
+QC-00201,CUST-0552,2026-06-09,Everyday Products,85.25,Paid,Available,2026-06-11,2026-06-12,2026-06-15,2026-06-17,Delivered,No,Late,No,No
+QC-00202,CUST-0521,2026-05-17,Fashion,257.65,Paid,Available,2026-05-20,2026-05-21,2026-05-23,2026-05-24,Delivered,No,Late,No,No
+QC-00203,CUST-0088,2026-02-28,Electronics,302.78,Paid,Available,2026-03-03,2026-03-04,2026-03-06,2026-03-06,Delivered,No,On Time,No,Yes
+QC-00204,CUST-0751,2026-01-28,Fashion,98.2,Paid,Available,2026-01-29,2026-01-30,2026-02-02,2026-02-02,Delivered,No,On Time,No,No
+QC-00205,CUST-0342,2026-02-27,Everyday Products,79.59,Paid,Available,2026-02-28,2026-03-01,2026-03-05,2026-03-07,Delivered,No,Late,No,Yes
+QC-00206,CUST-0756,2026-02-12,Home Appliances,147.6,Paid,Limited,2026-02-14,2026-02-16,2026-02-21,2026-02-21,Delivered,No,On Time,Yes,Yes
+QC-00207,CUST-0167,2026-05-14,Fashion,89.74,Paid,Available,2026-05-16,2026-05-17,2026-05-23,2026-05-23,Delivered,No,On Time,No,No
+QC-00208,CUST-0303,2026-02-13,Home Appliances,64.47,Paid,Available,2026-02-15,2026-02-16,2026-02-19,2026-02-19,Delivered,No,On Time,No,No
+QC-00209,CUST-0366,2026-05-14,Home Appliances,64.69,Paid,Available,2026-05-15,2026-05-16,2026-05-19,2026-05-19,Delivered,No,On Time,No,No
+QC-00210,CUST-0398,2026-02-12,Fashion,57.11,Paid,Available,2026-02-13,2026-02-14,2026-02-17,2026-02-17,Delivered,No,On Time,No,No
+QC-00211,CUST-0765,2026-05-15,Fashion,22.42,Paid,Available,2026-05-17,2026-05-19,2026-05-22,2026-05-22,Delivered,No,On Time,No,No
+QC-00212,CUST-0664,2026-02-03,Electronics,326.9,Paid,Limited,2026-02-05,2026-02-06,2026-02-08,2026-02-08,Delivered,No,On Time,No,No
+QC-00213,CUST-0433,2026-04-21,Everyday Products,62.49,Paid,Available,2026-04-24,2026-04-25,2026-04-30,2026-04-30,Delivered,No,On Time,No,No
+QC-00214,CUST-0551,2026-01-04,Home Appliances,102.7,Paid,Limited,2026-01-06,2026-01-07,2026-01-12,2026-01-12,Delivered,No,On Time,No,No
+QC-00215,CUST-0740,2026-05-30,Fashion,68.59,Paid,Available,2026-06-01,2026-06-02,2026-06-06,2026-06-06,Delivered,No,On Time,No,No
+QC-00216,CUST-0553,2026-03-06,Electronics,111.64,Paid,Limited,2026-03-08,2026-03-09,2026-03-15,2026-03-15,Delivered,No,On Time,No,No
+QC-00217,CUST-0168,2026-06-01,Fashion,110.39,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00218,CUST-0120,2026-02-05,Electronics,138.35,Paid,Available,2026-02-09,2026-02-10,2026-02-12,2026-02-12,Delivered,No,On Time,No,No
+QC-00219,CUST-0384,2026-05-20,Electronics,215.8,Paid,Available,2026-05-22,2026-05-23,2026-05-25,2026-05-25,Delivered,No,On Time,No,No
+QC-00220,CUST-0222,2026-04-03,Electronics,108.21,Paid,Limited,2026-04-06,2026-04-07,2026-04-09,2026-04-10,Delivered,No,Late,No,No
+QC-00221,CUST-0614,2026-04-19,Fashion,106.09,Paid,Available,2026-04-22,2026-04-23,2026-04-28,2026-04-28,Delivered,No,On Time,No,No
+QC-00222,CUST-0130,2026-02-11,Fashion,127.36,Paid,Available,2026-02-12,2026-02-13,2026-02-17,2026-02-17,Delivered,No,On Time,No,No
+QC-00223,CUST-0335,2026-02-05,Electronics,156.3,Paid,Available,2026-02-08,2026-02-10,2026-02-13,2026-02-15,Delivered,No,Late,No,No
+QC-00224,CUST-0110,2026-05-13,Everyday Products,111.49,Paid,Available,2026-05-14,2026-05-15,2026-05-20,2026-05-22,Delivered,No,Late,No,No
+QC-00225,CUST-0632,2026-05-19,Electronics,89.84,Paid,Limited,2026-05-20,2026-05-21,2026-05-23,2026-05-25,Delivered,No,Late,No,No
+QC-00226,CUST-0664,2026-02-11,Home Appliances,158.36,Paid,Available,2026-02-13,2026-02-13,2026-02-15,2026-02-15,Delivered,No,On Time,Yes,No
+QC-00227,CUST-0357,2026-01-08,Electronics,112.54,Paid,Available,2026-01-12,2026-01-13,2026-01-17,2026-01-18,Delivered,No,Late,No,No
+QC-00228,CUST-0511,2026-05-10,Everyday Products,182.44,Paid,Available,2026-05-12,2026-05-13,2026-05-18,2026-05-18,Delivered,No,On Time,No,No
+QC-00229,CUST-0569,2026-01-26,Electronics,112.8,Paid,Available,2026-01-28,2026-01-30,2026-02-02,2026-02-04,Delivered,No,Late,No,No
+QC-00230,CUST-0368,2026-02-18,Fashion,81.33,Paid,Available,2026-02-20,2026-02-20,2026-02-24,2026-02-26,Delivered,No,Late,No,No
+QC-00231,CUST-0600,2026-06-03,Everyday Products,261.42,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00232,CUST-0085,2026-03-03,Home Appliances,97.2,Paid,Available,2026-03-05,2026-03-06,2026-03-09,2026-03-09,Delivered,No,On Time,No,No
+QC-00233,CUST-0090,2026-06-27,Electronics,257.37,Paid,Available,2026-06-29,2026-06-30,2026-07-05,2026-07-05,Delivered,No,On Time,No,No
+QC-00234,CUST-0320,2026-03-11,Everyday Products,150.2,Paid,Available,2026-03-13,2026-03-14,2026-03-16,2026-03-16,Delivered,No,On Time,Yes,No
+QC-00235,CUST-0772,2026-03-15,Home Appliances,33.58,Paid,Available,2026-03-17,2026-03-17,2026-03-23,2026-03-25,Delivered,No,Late,No,No
+QC-00236,CUST-0173,2026-03-10,Fashion,70.3,Paid,Available,2026-03-13,2026-03-14,2026-03-17,2026-03-17,Delivered,No,On Time,No,Yes
+QC-00237,CUST-0443,2026-05-29,Home Appliances,56.53,Paid,Available,2026-05-30,2026-05-30,2026-06-04,2026-06-04,Delivered,No,On Time,No,Yes
+QC-00238,CUST-0331,2026-04-23,Home Appliances,59.55,Failed,Available,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00239,CUST-0413,2026-05-15,Everyday Products,67.86,Paid,Available,2026-05-19,2026-05-20,2026-05-24,2026-05-26,Delivered,No,Late,No,No
+QC-00240,CUST-0181,2026-03-03,Home Appliances,86.46,Paid,Available,2026-03-06,2026-03-08,2026-03-14,2026-03-15,Delivered,No,Late,No,No
+QC-00241,CUST-0475,2026-03-03,Fashion,52.87,Paid,Available,2026-03-04,2026-03-05,2026-03-10,2026-03-10,Delivered,No,On Time,No,No
+QC-00242,CUST-0706,2026-03-05,Fashion,145.67,Paid,Available,2026-03-08,2026-03-09,2026-03-13,2026-03-13,Delivered,No,On Time,No,No
+QC-00243,CUST-0778,2026-01-25,Home Appliances,152.32,Paid,Available,2026-01-26,2026-01-27,2026-01-31,2026-02-01,Delivered,No,Late,No,No
+QC-00244,CUST-0420,2026-06-04,Home Appliances,68.81,Paid,Available,2026-06-08,2026-06-09,2026-06-12,2026-06-14,Delivered,No,Late,Yes,No
+QC-00245,CUST-0218,2026-05-27,Everyday Products,104.8,Paid,Available,2026-05-30,2026-05-31,2026-06-03,2026-06-03,Delivered,No,On Time,No,Yes
+QC-00246,CUST-0453,2026-05-18,Fashion,71.34,Paid,Available,2026-05-20,2026-05-21,2026-05-26,2026-05-26,Delivered,No,On Time,No,Yes
+QC-00247,CUST-0442,2026-04-13,Fashion,89.82,Paid,Available,2026-04-16,2026-04-17,2026-04-19,2026-04-19,Delivered,No,On Time,No,No
+QC-00248,CUST-0121,2026-03-15,Home Appliances,126.44,Paid,Limited,2026-03-17,2026-03-18,2026-03-22,2026-03-22,Delivered,No,On Time,No,Yes
+QC-00249,CUST-0456,2026-04-05,Home Appliances,126.57,Paid,Limited,2026-04-06,2026-04-07,2026-04-12,2026-04-12,Delivered,No,On Time,No,No
+QC-00250,CUST-0149,2026-01-05,Home Appliances,147.26,Paid,Available,2026-01-08,2026-01-10,2026-01-13,2026-01-14,Delivered,No,Late,No,Yes
+QC-00251,CUST-0240,2026-03-18,Home Appliances,126.11,Paid,Available,2026-03-22,2026-03-24,2026-03-27,2026-03-27,Delivered,No,On Time,No,No
+QC-00252,CUST-0147,2026-05-28,Home Appliances,86.43,Paid,Available,2026-05-30,2026-05-31,2026-06-02,2026-06-02,Delivered,No,On Time,No,No
+QC-00253,CUST-0275,2026-04-11,Electronics,372.42,Paid,Available,2026-04-12,2026-04-13,2026-04-16,2026-04-16,Delivered,No,On Time,No,No
+QC-00254,CUST-0649,2026-06-06,Home Appliances,151.71,Paid,Limited,2026-06-09,2026-06-10,2026-06-14,2026-06-17,Delivered,No,Late,No,No
+QC-00255,CUST-0410,2026-04-12,Everyday Products,104.21,Paid,Available,2026-04-15,2026-04-16,2026-04-20,2026-04-20,Delivered,No,On Time,No,No
+QC-00256,CUST-0563,2026-06-18,Electronics,142.35,Paid,Available,2026-06-20,2026-06-21,2026-06-24,2026-06-24,Delivered,No,On Time,No,No
+QC-00257,CUST-0691,2026-06-13,Home Appliances,61.98,Paid,Available,2026-06-14,2026-06-15,2026-06-21,2026-06-21,Delivered,No,On Time,No,No
+QC-00258,CUST-0345,2026-06-08,Everyday Products,62.04,Paid,Available,2026-06-09,2026-06-10,2026-06-12,2026-06-12,Delivered,No,On Time,Yes,No
+QC-00259,CUST-0696,2026-03-06,Electronics,250.3,Paid,Available,2026-03-07,2026-03-08,2026-03-11,2026-03-11,Delivered,No,On Time,No,No
+QC-00260,CUST-0695,2026-01-19,Everyday Products,60.21,Pending,Available,2026-01-21,2026-01-22,2026-01-24,2026-01-24,Delivered,No,On Time,No,No
+QC-00261,CUST-0435,2026-03-10,Fashion,65.47,Paid,Available,2026-03-14,2026-03-16,2026-03-20,2026-03-20,Delivered,No,On Time,No,No
+QC-00262,CUST-0664,2026-04-07,Home Appliances,96.56,Paid,Available,2026-04-10,2026-04-11,2026-04-14,2026-04-14,Delivered,No,On Time,No,No
+QC-00263,CUST-0062,2026-04-20,Home Appliances,71.41,Paid,Available,2026-04-24,2026-04-25,2026-04-28,2026-04-28,Delivered,No,On Time,Yes,No
+QC-00264,CUST-0742,2026-04-24,Everyday Products,43.82,Paid,Available,2026-04-28,2026-04-29,2026-05-03,2026-05-03,Delivered,No,On Time,No,No
+QC-00265,CUST-0011,2026-06-01,Fashion,73.94,Paid,Available,2026-06-02,2026-06-03,2026-06-07,2026-06-07,Delivered,No,On Time,No,Yes
+QC-00266,CUST-0573,2026-03-18,Home Appliances,76.02,Paid,Available,2026-03-21,2026-03-22,2026-03-27,2026-03-28,Delivered,No,Late,No,No
+QC-00267,CUST-0134,2026-05-03,Home Appliances,64.67,Paid,Available,2026-05-05,2026-05-06,2026-05-11,2026-05-11,Delivered,No,On Time,No,No
+QC-00268,CUST-0593,2026-03-14,Home Appliances,252.51,Paid,Available,2026-03-15,2026-03-15,2026-03-17,2026-03-17,Delivered,No,On Time,Yes,No
+QC-00269,CUST-0488,2026-02-10,Everyday Products,116.29,Paid,Available,2026-02-11,2026-02-12,2026-02-18,2026-02-18,Delivered,No,On Time,No,No
+QC-00270,CUST-0347,2026-04-10,Everyday Products,114.08,Paid,Available,2026-04-11,2026-04-13,2026-04-17,2026-04-17,Delivered,No,On Time,No,No
+QC-00271,CUST-0039,2026-02-25,Electronics,279.38,Paid,Available,2026-02-27,2026-02-28,2026-03-05,2026-03-10,Delivered,No,Late,No,No
+QC-00272,CUST-0677,2026-06-06,Fashion,61.02,Paid,Limited,2026-06-09,2026-06-09,2026-06-14,2026-06-14,Delivered,No,On Time,No,No
+QC-00273,CUST-0335,2026-02-27,Home Appliances,50.64,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00274,CUST-0215,2026-05-15,Electronics,84.85,Paid,Available,2026-05-18,2026-05-19,2026-05-24,2026-05-26,Delivered,No,Late,No,No
+QC-00275,CUST-0638,2026-06-03,Everyday Products,86.09,Paid,Limited,2026-06-06,2026-06-08,2026-06-13,2026-06-13,Delivered,No,On Time,No,No
+QC-00276,CUST-0081,2026-01-08,Home Appliances,63.96,Pending,Available,2026-01-09,2026-01-10,2026-01-13,2026-01-13,Delivered,No,On Time,Yes,No
+QC-00277,CUST-0552,2026-02-09,Fashion,46.25,Paid,Available,2026-02-10,2026-02-11,2026-02-14,2026-02-14,Delivered,No,On Time,No,Yes
+QC-00278,CUST-0160,2026-06-01,Electronics,91.87,Paid,Limited,2026-06-03,2026-06-04,2026-06-07,2026-06-08,Delivered,No,Late,No,No
+QC-00279,CUST-0225,2026-05-26,Home Appliances,105.99,Paid,Available,2026-05-30,2026-05-31,2026-06-04,2026-06-04,Delivered,No,On Time,No,No
+QC-00280,CUST-0212,2026-06-10,Everyday Products,274.63,Paid,Available,2026-06-12,2026-06-13,2026-06-17,2026-06-18,Delivered,No,Late,No,No
+QC-00281,CUST-0723,2026-05-26,Fashion,67.25,Paid,Available,2026-05-27,2026-05-28,2026-05-31,2026-06-02,Delivered,No,Late,No,No
+QC-00282,CUST-0087,2026-02-07,Home Appliances,41.88,Paid,Available,2026-02-09,2026-02-11,2026-02-13,2026-02-13,Delivered,No,On Time,No,No
+QC-00283,CUST-0729,2026-05-09,Everyday Products,88.62,Paid,Available,2026-05-10,2026-05-11,2026-05-14,2026-05-15,Delivered,No,Late,No,No
+QC-00284,CUST-0111,2026-05-14,Fashion,109.27,Paid,Available,2026-05-15,2026-05-16,2026-05-19,2026-05-19,Delivered,No,On Time,No,No
+QC-00285,CUST-0278,2026-04-24,Electronics,182.15,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00286,CUST-0046,2026-06-14,Everyday Products,95.15,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00287,CUST-0564,2026-05-20,Fashion,99.1,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00288,CUST-0483,2026-05-15,Fashion,149.12,Paid,Available,2026-05-18,2026-05-20,2026-05-24,2026-05-24,Delivered,No,On Time,No,No
+QC-00289,CUST-0352,2026-05-27,Home Appliances,39.51,Paid,Available,2026-05-29,2026-05-30,2026-06-02,2026-06-02,Delivered,No,On Time,No,No
+QC-00290,CUST-0326,2026-02-22,Home Appliances,205.49,Paid,Available,2026-02-24,2026-02-25,2026-02-28,2026-03-02,Delivered,No,Late,No,No
+QC-00291,CUST-0262,2026-03-23,Everyday Products,248.92,Paid,Available,2026-03-25,2026-03-27,2026-03-31,2026-03-31,Delivered,No,On Time,No,No
+QC-00292,CUST-0335,2026-03-16,Everyday Products,57.23,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00293,CUST-0038,2026-02-07,Home Appliances,44.23,Paid,Available,2026-02-09,2026-02-10,2026-02-12,2026-02-12,Delivered,No,On Time,No,No
+QC-00294,CUST-0137,2026-05-23,Everyday Products,122.88,Paid,Available,2026-05-25,2026-05-27,2026-06-01,2026-06-01,Delivered,No,On Time,No,No
+QC-00295,CUST-0493,2026-06-05,Electronics,107.68,Paid,Available,2026-06-07,2026-06-07,2026-06-11,2026-06-11,Delivered,No,On Time,No,No
+QC-00296,CUST-0260,2026-06-12,Home Appliances,152.06,Paid,Available,2026-06-14,2026-06-16,2026-06-22,2026-06-23,Delivered,No,Late,No,No
+QC-00297,CUST-0204,2026-02-04,Everyday Products,225.13,Paid,Available,2026-02-06,2026-02-07,2026-02-09,2026-02-09,Delivered,No,On Time,No,No
+QC-00298,CUST-0281,2026-06-23,Home Appliances,106.02,Paid,Available,2026-06-25,2026-06-26,2026-06-29,2026-06-29,Delivered,No,On Time,No,No
+QC-00299,CUST-0312,2026-05-06,Everyday Products,255.78,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00300,CUST-0596,2026-04-28,Fashion,66.79,Paid,Available,2026-04-30,2026-05-01,2026-05-05,2026-05-05,Delivered,No,On Time,No,No
+QC-00301,CUST-0067,2026-04-23,Electronics,200.34,Paid,Limited,2026-04-25,2026-04-26,2026-04-30,2026-05-01,Delivered,No,Late,No,No
+QC-00302,CUST-0495,2026-04-05,Home Appliances,90.38,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00303,CUST-0522,2026-05-31,Electronics,165.2,Paid,Available,2026-06-02,2026-06-03,2026-06-06,2026-06-09,Delivered,No,Late,No,No
+QC-00304,CUST-0501,2026-05-12,Home Appliances,78.38,Paid,Available,2026-05-15,2026-05-15,2026-05-18,2026-05-20,Delivered,No,Late,No,Yes
+QC-00305,CUST-0677,2026-05-04,Home Appliances,137.39,Paid,Available,2026-05-07,2026-05-09,2026-05-13,2026-05-13,Delivered,No,On Time,No,No
+QC-00306,CUST-0080,2026-03-02,Home Appliances,32.24,Paid,Limited,2026-03-05,2026-03-06,2026-03-12,2026-03-12,Delivered,No,On Time,No,No
+QC-00307,CUST-0778,2026-05-29,Fashion,261.92,Paid,Available,2026-06-02,2026-06-03,2026-06-07,2026-06-08,Delivered,No,Late,No,No
+QC-00308,CUST-0541,2026-02-20,Home Appliances,41.0,Paid,Available,2026-02-23,2026-02-24,2026-02-27,2026-02-27,Delivered,No,On Time,No,Yes
+QC-00309,CUST-0646,2026-05-24,Everyday Products,48.34,Paid,Available,2026-05-26,2026-05-27,2026-05-31,2026-06-03,Delivered,No,Late,Yes,No
+QC-00310,CUST-0220,2026-05-10,Electronics,142.85,Paid,Limited,2026-05-14,2026-05-14,2026-05-18,2026-05-18,Delivered,No,On Time,No,No
+QC-00311,CUST-0475,2026-06-06,Electronics,147.86,Paid,Available,2026-06-09,2026-06-11,2026-06-14,2026-06-14,Delivered,No,On Time,Yes,No
+QC-00312,CUST-0215,2026-03-15,Fashion,191.87,Paid,Available,2026-03-16,2026-03-17,2026-03-21,2026-03-24,Delivered,No,Late,No,No
+QC-00313,CUST-0521,2026-03-01,Everyday Products,91.37,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00314,CUST-0278,2026-05-31,Fashion,69.73,Paid,Limited,2026-06-01,2026-06-01,2026-06-03,2026-06-03,Delivered,No,On Time,No,No
+QC-00315,CUST-0140,2026-04-03,Everyday Products,105.5,Paid,Available,2026-04-05,2026-04-06,2026-04-09,2026-04-12,Delivered,No,Late,No,No
+QC-00316,CUST-0373,2026-04-20,Home Appliances,63.77,Paid,Available,2026-04-22,2026-04-22,2026-04-24,2026-04-25,Delivered,No,Late,Yes,No
+QC-00317,CUST-0546,2026-05-26,Everyday Products,114.25,Paid,Available,2026-05-27,2026-05-28,2026-06-02,2026-06-02,Delivered,No,On Time,No,Yes
+QC-00318,CUST-0156,2026-01-01,Fashion,62.05,Paid,Available,2026-01-03,2026-01-04,2026-01-07,2026-01-07,Delivered,No,On Time,No,No
+QC-00319,CUST-0747,2026-03-21,Fashion,172.93,Paid,Available,2026-03-24,2026-03-25,2026-03-29,2026-03-29,Delivered,No,On Time,No,No
+QC-00320,CUST-0135,2026-03-15,Fashion,85.63,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00321,CUST-0683,2026-01-28,Electronics,29.58,Pending,Available,2026-01-31,2026-02-01,2026-02-05,2026-02-05,Delivered,No,On Time,No,No
+QC-00322,CUST-0307,2026-04-15,Electronics,128.28,Paid,Limited,2026-04-16,2026-04-18,2026-04-20,2026-04-20,Delivered,No,On Time,No,Yes
+QC-00323,CUST-0143,2026-03-03,Fashion,42.88,Paid,Available,2026-03-07,2026-03-08,2026-03-11,2026-03-12,Delivered,No,Late,No,Yes
+QC-00324,CUST-0554,2026-06-10,Home Appliances,339.72,Paid,Available,2026-06-11,2026-06-12,2026-06-16,2026-06-17,Delivered,No,Late,No,Yes
+QC-00325,CUST-0132,2026-03-26,Home Appliances,92.26,Paid,Available,2026-03-29,2026-03-30,2026-04-03,2026-04-03,Delivered,No,On Time,No,No
+QC-00326,CUST-0173,2026-05-17,Everyday Products,77.17,Pending,Available,2026-05-18,2026-05-19,2026-05-23,2026-05-28,Delivered,No,Late,No,No
+QC-00327,CUST-0710,2026-03-21,Fashion,71.71,Paid,Available,2026-03-24,2026-03-25,2026-03-29,2026-03-29,Delivered,No,On Time,No,No
+QC-00328,CUST-0770,2026-05-17,Electronics,494.75,Paid,Available,2026-05-19,2026-05-20,2026-05-24,2026-05-26,Delivered,No,Late,Yes,No
+QC-00329,CUST-0697,2026-02-07,Fashion,59.55,Paid,Available,2026-02-09,2026-02-10,2026-02-15,2026-02-15,Delivered,No,On Time,No,No
+QC-00330,CUST-0424,2026-01-07,Fashion,98.09,Paid,Available,2026-01-08,2026-01-09,2026-01-11,2026-01-11,Delivered,No,On Time,No,Yes
+QC-00331,CUST-0560,2026-05-30,Everyday Products,16.06,Paid,Available,2026-06-01,2026-06-02,2026-06-06,2026-06-06,Delivered,No,On Time,No,No
+QC-00332,CUST-0308,2026-06-20,Electronics,70.86,Paid,Available,2026-06-21,2026-06-23,2026-06-27,2026-06-27,Delivered,No,On Time,Yes,No
+QC-00333,CUST-0527,2026-05-04,Fashion,30.5,Paid,Available,2026-05-07,2026-05-09,2026-05-13,2026-05-13,Delivered,No,On Time,No,Yes
+QC-00334,CUST-0556,2026-03-28,Home Appliances,86.47,Pending,Available,2026-03-29,2026-03-30,2026-04-03,2026-04-06,Delivered,No,Late,No,No
+QC-00335,CUST-0477,2026-02-02,Electronics,232.72,Paid,Available,2026-02-05,2026-02-06,2026-02-10,2026-02-10,Delivered,No,On Time,No,Yes
+QC-00336,CUST-0159,2026-01-22,Everyday Products,56.14,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00337,CUST-0150,2026-06-15,Home Appliances,35.72,Paid,Available,2026-06-17,2026-06-18,2026-06-22,2026-06-25,Delivered,No,Late,No,No
+QC-00338,CUST-0483,2026-04-08,Electronics,216.7,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00339,CUST-0060,2026-02-23,Electronics,129.84,Paid,Available,2026-02-25,2026-02-26,2026-03-02,2026-03-02,Delivered,No,On Time,No,No
+QC-00340,CUST-0362,2026-05-16,Electronics,243.95,Paid,Available,2026-05-17,2026-05-18,2026-05-22,2026-05-22,Delivered,No,On Time,Yes,Yes
+QC-00341,CUST-0029,2026-04-27,Home Appliances,185.15,Paid,Limited,2026-04-30,2026-05-01,2026-05-07,2026-05-08,Delivered,No,Late,No,No
+QC-00342,CUST-0516,2026-02-17,Fashion,85.48,Paid,Available,2026-02-19,2026-02-21,2026-02-25,2026-02-25,Delivered,No,On Time,No,No
+QC-00343,CUST-0093,2026-03-28,Fashion,27.04,Paid,Available,2026-03-30,2026-03-31,2026-04-04,2026-04-05,Delivered,No,Late,Yes,No
+QC-00344,CUST-0680,2026-05-08,Everyday Products,62.91,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00345,CUST-0205,2026-04-26,Everyday Products,27.68,Paid,Available,2026-04-29,2026-04-30,2026-05-04,2026-05-04,Delivered,No,On Time,No,No
+QC-00346,CUST-0247,2026-05-09,Fashion,48.84,Paid,Available,2026-05-11,2026-05-12,2026-05-17,2026-05-17,Delivered,No,On Time,No,No
+QC-00347,CUST-0678,2026-04-21,Fashion,74.34,Paid,Available,2026-04-22,2026-04-23,2026-04-29,2026-04-29,Delivered,No,On Time,No,No
+QC-00348,CUST-0218,2026-02-06,Everyday Products,54.22,Paid,Available,2026-02-08,2026-02-08,2026-02-12,2026-02-12,Delivered,No,On Time,No,No
+QC-00349,CUST-0163,2026-04-03,Home Appliances,90.1,Paid,Available,2026-04-06,2026-04-07,2026-04-10,2026-04-11,Delivered,No,Late,No,Yes
+QC-00350,CUST-0739,2026-05-17,Everyday Products,140.16,Paid,Available,2026-05-19,2026-05-20,2026-05-24,2026-05-27,Delivered,No,Late,No,No
+QC-00351,CUST-0471,2026-06-07,Everyday Products,100.35,Paid,Available,2026-06-11,2026-06-11,2026-06-16,2026-06-16,Delivered,No,On Time,No,No
+QC-00352,CUST-0317,2026-02-28,Home Appliances,151.45,Paid,Limited,2026-03-03,2026-03-04,2026-03-09,2026-03-12,Delivered,No,Late,No,No
+QC-00353,CUST-0573,2026-04-16,Everyday Products,264.05,Paid,Available,2026-04-18,2026-04-19,2026-04-22,2026-04-24,Delivered,No,Late,No,No
+QC-00354,CUST-0094,2026-06-24,Everyday Products,197.03,Paid,Available,2026-06-25,2026-06-26,2026-06-30,2026-07-03,Delivered,No,Late,No,No
+QC-00355,CUST-0757,2026-05-06,Fashion,23.82,Paid,Available,2026-05-10,2026-05-12,2026-05-14,2026-05-14,Delivered,No,On Time,Yes,No
+QC-00356,CUST-0119,2026-01-31,Fashion,94.63,Paid,Available,2026-02-03,2026-02-04,2026-02-08,2026-02-08,Delivered,No,On Time,No,No
+QC-00357,CUST-0363,2026-05-05,Electronics,58.62,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00358,CUST-0118,2026-01-25,Fashion,65.49,Paid,Available,2026-01-27,2026-01-28,2026-01-31,2026-01-31,Delivered,No,On Time,Yes,No
+QC-00359,CUST-0209,2026-04-22,Fashion,180.0,Paid,Available,2026-04-24,2026-04-25,2026-04-29,2026-04-29,Delivered,No,On Time,No,No
+QC-00360,CUST-0194,2026-03-31,Everyday Products,110.93,Paid,Available,2026-04-02,2026-04-02,2026-04-07,2026-04-07,Delivered,No,On Time,No,No
+QC-00361,CUST-0032,2026-01-27,Everyday Products,89.33,Paid,Available,2026-01-28,2026-01-29,2026-02-02,2026-02-02,Delivered,No,On Time,No,No
+QC-00362,CUST-0650,2026-01-31,Fashion,128.94,Paid,Limited,2026-02-03,2026-02-03,2026-02-08,2026-02-11,Delivered,No,Late,No,No
+QC-00363,CUST-0295,2026-04-29,Home Appliances,114.77,Paid,Available,2026-05-01,2026-05-02,2026-05-04,2026-05-06,Delivered,No,Late,No,No
+QC-00364,CUST-0408,2026-03-06,Home Appliances,44.94,Paid,Available,2026-03-08,2026-03-09,2026-03-14,2026-03-14,Delivered,No,On Time,Yes,No
+QC-00365,CUST-0472,2026-06-22,Electronics,348.7,Paid,Limited,2026-06-23,2026-06-23,2026-06-28,2026-06-29,Delivered,No,Late,No,No
+QC-00366,CUST-0500,2026-06-10,Home Appliances,65.85,Paid,Limited,2026-06-13,2026-06-14,2026-06-18,2026-06-18,Delivered,No,On Time,No,No
+QC-00367,CUST-0111,2026-02-17,Fashion,150.61,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00368,CUST-0574,2026-01-05,Fashion,114.84,Paid,Available,2026-01-07,2026-01-08,2026-01-10,2026-01-10,Delivered,No,On Time,No,No
+QC-00369,CUST-0467,2026-01-15,Fashion,111.59,Paid,Limited,2026-01-16,2026-01-17,2026-01-21,2026-01-21,Delivered,No,On Time,No,Yes
+QC-00370,CUST-0624,2026-06-27,Everyday Products,85.34,Paid,Available,2026-06-29,2026-06-30,2026-07-04,2026-07-04,Delivered,No,On Time,No,No
+QC-00371,CUST-0715,2026-04-21,Electronics,135.71,Paid,Available,2026-04-22,2026-04-24,2026-04-27,2026-04-30,Delivered,No,Late,No,Yes
+QC-00372,CUST-0774,2026-01-30,Home Appliances,83.01,Paid,Available,2026-02-01,2026-02-02,2026-02-06,2026-02-06,Delivered,No,On Time,No,No
+QC-00373,CUST-0081,2026-06-26,Home Appliances,69.92,Paid,Limited,2026-06-27,2026-06-27,2026-07-01,2026-07-02,Delivered,No,Late,No,No
+QC-00374,CUST-0480,2026-04-19,Everyday Products,94.94,Paid,Available,2026-04-20,2026-04-21,2026-04-26,2026-04-26,Delivered,No,On Time,No,No
+QC-00375,CUST-0560,2026-04-25,Home Appliances,103.18,Paid,Available,2026-04-29,2026-04-30,2026-05-04,2026-05-04,Delivered,No,On Time,No,Yes
+QC-00376,CUST-0283,2026-02-20,Electronics,130.85,Paid,Available,2026-02-22,2026-02-24,2026-02-27,2026-02-27,Delivered,No,On Time,No,No
+QC-00377,CUST-0039,2026-03-10,Home Appliances,297.13,Paid,Available,2026-03-11,2026-03-12,2026-03-17,2026-03-17,Delivered,No,On Time,No,No
+QC-00378,CUST-0605,2026-03-16,Electronics,282.32,Paid,Available,2026-03-17,2026-03-19,2026-03-24,2026-03-24,Delivered,No,On Time,Yes,No
+QC-00379,CUST-0072,2026-04-02,Electronics,200.8,Pending,Available,2026-04-05,2026-04-05,2026-04-08,2026-04-10,Delivered,No,Late,No,No
+QC-00380,CUST-0578,2026-04-13,Everyday Products,44.65,Paid,Available,2026-04-15,2026-04-16,2026-04-18,2026-04-18,Delivered,No,On Time,No,No
+QC-00381,CUST-0396,2026-01-30,Electronics,104.07,Paid,Available,2026-01-31,2026-02-01,2026-02-06,2026-02-06,Delivered,No,On Time,No,No
+QC-00382,CUST-0629,2026-06-03,Everyday Products,167.96,Paid,Available,2026-06-06,2026-06-07,2026-06-12,2026-06-12,Delivered,No,On Time,No,Yes
+QC-00383,CUST-0554,2026-01-22,Everyday Products,142.48,Paid,Available,2026-01-24,2026-01-25,2026-01-27,2026-01-30,Delivered,No,Late,No,No
+QC-00384,CUST-0157,2026-04-09,Electronics,133.73,Paid,Available,2026-04-13,2026-04-14,2026-04-18,2026-04-18,Delivered,No,On Time,No,No
+QC-00385,CUST-0138,2026-04-01,Home Appliances,47.53,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00386,CUST-0108,2026-06-20,Electronics,45.48,Paid,Available,2026-06-23,2026-06-24,2026-06-29,2026-06-29,Delivered,No,On Time,No,No
+QC-00387,CUST-0095,2026-05-15,Everyday Products,154.37,Paid,Available,2026-05-19,2026-05-20,2026-05-24,2026-05-24,Delivered,No,On Time,No,No
+QC-00388,CUST-0548,2026-04-12,Fashion,45.31,Paid,Available,2026-04-15,2026-04-16,2026-04-20,2026-04-22,Delivered,No,Late,No,No
+QC-00389,CUST-0019,2026-04-25,Home Appliances,116.62,Paid,Available,2026-04-26,2026-04-27,2026-04-29,2026-04-29,Delivered,No,On Time,No,No
+QC-00390,CUST-0767,2026-05-10,Electronics,167.26,Paid,Available,2026-05-12,2026-05-13,2026-05-18,2026-05-18,Delivered,No,On Time,No,No
+QC-00391,CUST-0771,2026-04-07,Electronics,125.7,Paid,Available,2026-04-08,2026-04-09,2026-04-12,2026-04-13,Delivered,No,Late,No,No
+QC-00392,CUST-0343,2026-01-18,Electronics,113.38,Paid,Limited,2026-01-21,2026-01-22,2026-01-27,2026-01-27,Delivered,No,On Time,No,No
+QC-00393,CUST-0315,2026-04-18,Fashion,204.88,Paid,Available,2026-04-20,2026-04-21,2026-04-24,2026-04-24,Delivered,No,On Time,No,No
+QC-00394,CUST-0248,2026-01-11,Everyday Products,43.71,Paid,Available,2026-01-13,2026-01-15,2026-01-19,2026-01-19,Delivered,No,On Time,No,No
+QC-00395,CUST-0735,2026-02-21,Home Appliances,50.92,Paid,Available,2026-02-22,2026-02-22,2026-02-26,2026-02-28,Delivered,No,Late,No,Yes
+QC-00396,CUST-0708,2026-04-19,Everyday Products,79.67,Paid,Available,2026-04-21,2026-04-21,2026-04-26,2026-04-29,Delivered,No,Late,No,No
+QC-00397,CUST-0410,2026-04-05,Fashion,82.42,Paid,Available,2026-04-07,2026-04-09,2026-04-13,2026-04-16,Delivered,No,Late,No,No
+QC-00398,CUST-0527,2026-05-05,Fashion,79.13,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00399,CUST-0429,2026-03-21,Home Appliances,146.95,Paid,Available,2026-03-22,2026-03-22,2026-03-24,2026-03-25,Delivered,No,Late,No,No
+QC-00400,CUST-0501,2026-01-06,Electronics,92.17,Failed,Limited,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00401,CUST-0610,2026-01-03,Fashion,36.35,Paid,Available,2026-01-06,2026-01-07,2026-01-09,2026-01-11,Delivered,No,Late,No,No
+QC-00402,CUST-0450,2026-03-28,Fashion,29.83,Paid,Available,2026-03-30,2026-03-31,2026-04-05,2026-04-05,Delivered,No,On Time,Yes,No
+QC-00403,CUST-0117,2026-02-10,Fashion,19.54,Paid,Available,2026-02-13,2026-02-15,2026-02-20,2026-02-20,Delivered,No,On Time,No,No
+QC-00404,CUST-0495,2026-05-04,Everyday Products,45.23,Paid,Limited,2026-05-08,2026-05-09,2026-05-12,2026-05-12,Delivered,No,On Time,No,No
+QC-00405,CUST-0511,2026-03-05,Electronics,168.63,Paid,Available,2026-03-07,2026-03-08,2026-03-11,2026-03-11,Delivered,No,On Time,No,No
+QC-00406,CUST-0035,2026-06-24,Fashion,120.12,Paid,Limited,2026-06-28,2026-06-28,2026-07-01,2026-07-01,Delivered,No,On Time,No,No
+QC-00407,CUST-0144,2026-05-02,Everyday Products,127.05,Paid,Available,2026-05-03,2026-05-05,2026-05-08,2026-05-09,Delivered,No,Late,No,No
+QC-00408,CUST-0247,2026-04-25,Home Appliances,106.74,Paid,Available,2026-04-27,2026-04-29,2026-05-03,2026-05-03,Delivered,No,On Time,No,No
+QC-00409,CUST-0443,2026-04-21,Home Appliances,50.08,Paid,Limited,2026-04-23,2026-04-25,2026-04-28,2026-04-28,Delivered,No,On Time,No,Yes
+QC-00410,CUST-0362,2026-06-20,Electronics,195.18,Paid,Available,2026-06-22,2026-06-23,2026-06-28,2026-06-28,Delivered,No,On Time,No,No
+QC-00411,CUST-0544,2026-04-14,Fashion,74.76,Paid,Available,2026-04-15,2026-04-17,2026-04-20,2026-04-20,Delivered,No,On Time,No,No
+QC-00412,CUST-0577,2026-06-26,Electronics,180.89,Paid,Available,2026-06-28,2026-06-29,2026-07-02,2026-07-04,Delivered,No,Late,No,No
+QC-00413,CUST-0223,2026-02-21,Home Appliances,77.8,Paid,Available,2026-02-23,2026-02-24,2026-03-02,2026-03-02,Delivered,No,On Time,Yes,No
+QC-00414,CUST-0568,2026-06-03,Electronics,74.26,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00415,CUST-0469,2026-03-05,Fashion,178.86,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00416,CUST-0109,2026-05-15,Everyday Products,35.05,Paid,Limited,2026-05-16,2026-05-17,2026-05-22,2026-05-23,Delivered,No,Late,Yes,No
+QC-00417,CUST-0411,2026-04-28,Everyday Products,51.86,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00418,CUST-0251,2026-03-30,Electronics,140.6,Paid,Available,2026-04-02,2026-04-03,2026-04-06,2026-04-06,Delivered,No,On Time,No,No
+QC-00419,CUST-0053,2026-05-12,Fashion,171.92,Paid,Available,2026-05-14,2026-05-16,2026-05-22,2026-05-23,Delivered,No,Late,No,No
+QC-00420,CUST-0770,2026-06-25,Home Appliances,50.99,Failed,Limited,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00421,CUST-0538,2026-06-22,Fashion,52.3,Paid,Available,2026-06-23,2026-06-24,2026-06-28,2026-06-28,Delivered,No,On Time,Yes,No
+QC-00422,CUST-0384,2026-01-12,Home Appliances,85.32,Paid,Available,2026-01-14,2026-01-15,2026-01-20,2026-01-20,Delivered,No,On Time,No,No
+QC-00423,CUST-0262,2026-02-28,Electronics,36.21,Paid,Available,2026-03-04,2026-03-05,2026-03-08,2026-03-08,Delivered,No,On Time,No,Yes
+QC-00424,CUST-0038,2026-04-28,Fashion,140.64,Paid,Available,2026-05-01,2026-05-02,2026-05-06,2026-05-06,Delivered,No,On Time,No,No
+QC-00425,CUST-0647,2026-04-14,Fashion,12.59,Paid,Limited,2026-04-16,2026-04-18,2026-04-21,2026-04-21,Delivered,No,On Time,No,No
+QC-00426,CUST-0459,2026-01-04,Electronics,52.41,Paid,Available,2026-01-06,2026-01-06,2026-01-11,2026-01-11,Delivered,No,On Time,No,No
+QC-00427,CUST-0711,2026-05-31,Electronics,82.11,Pending,Limited,2026-06-03,2026-06-05,2026-06-09,2026-06-11,Delivered,No,Late,No,No
+QC-00428,CUST-0528,2026-04-14,Everyday Products,50.32,Paid,Available,2026-04-17,2026-04-17,2026-04-21,2026-04-24,Delivered,No,Late,No,No
+QC-00429,CUST-0195,2026-04-27,Electronics,425.23,Paid,Available,2026-04-29,2026-04-29,2026-05-03,2026-05-04,Delivered,No,Late,No,No
+QC-00430,CUST-0049,2026-03-10,Everyday Products,58.65,Paid,Available,2026-03-11,2026-03-12,2026-03-18,2026-03-18,Delivered,No,On Time,No,No
+QC-00431,CUST-0094,2026-04-22,Home Appliances,58.79,Paid,Available,2026-04-25,2026-04-26,2026-04-29,2026-05-02,Delivered,No,Late,No,No
+QC-00432,CUST-0668,2026-05-18,Fashion,90.53,Paid,Available,2026-05-20,2026-05-21,2026-05-23,2026-05-23,Delivered,No,On Time,No,No
+QC-00433,CUST-0008,2026-04-12,Electronics,189.21,Paid,Limited,2026-04-13,2026-04-14,2026-04-18,2026-04-18,Delivered,No,On Time,No,No
+QC-00434,CUST-0633,2026-05-14,Home Appliances,75.08,Paid,Available,2026-05-17,2026-05-18,2026-05-21,2026-05-23,Delivered,No,Late,Yes,No
+QC-00435,CUST-0483,2026-01-04,Electronics,67.25,Paid,Available,2026-01-06,2026-01-07,2026-01-11,2026-01-12,Delivered,No,Late,No,No
+QC-00436,CUST-0074,2026-04-16,Home Appliances,75.91,Paid,Available,2026-04-17,2026-04-18,2026-04-20,2026-04-20,Delivered,No,On Time,Yes,No
+QC-00437,CUST-0561,2026-01-08,Fashion,62.49,Paid,Available,2026-01-10,2026-01-11,2026-01-14,2026-01-15,Delivered,No,Late,Yes,No
+QC-00438,CUST-0508,2026-05-03,Fashion,74.91,Paid,Available,2026-05-05,2026-05-06,2026-05-09,2026-05-09,Delivered,No,On Time,No,No
+QC-00439,CUST-0234,2026-06-26,Electronics,359.01,Pending,Limited,2026-06-29,2026-06-30,2026-07-03,2026-07-03,Delivered,No,On Time,No,No
+QC-00440,CUST-0476,2026-02-16,Everyday Products,61.87,Paid,Available,2026-02-19,2026-02-19,2026-02-25,2026-02-28,Delivered,No,Late,No,No
+QC-00441,CUST-0249,2026-01-09,Electronics,75.28,Paid,Available,2026-01-13,2026-01-13,2026-01-18,2026-01-18,Delivered,No,On Time,No,No
+QC-00442,CUST-0016,2026-01-11,Electronics,379.43,Paid,Available,2026-01-12,2026-01-12,2026-01-17,2026-01-18,Delivered,No,Late,No,No
+QC-00443,CUST-0396,2026-02-12,Everyday Products,82.59,Paid,Available,2026-02-14,2026-02-15,2026-02-19,2026-02-19,Delivered,No,On Time,No,No
+QC-00444,CUST-0638,2026-03-10,Electronics,139.31,Paid,Limited,2026-03-14,2026-03-15,2026-03-19,2026-03-19,Delivered,No,On Time,No,No
+QC-00445,CUST-0176,2026-04-12,Fashion,32.67,Paid,Available,2026-04-15,2026-04-16,2026-04-21,2026-04-21,Delivered,No,On Time,Yes,No
+QC-00446,CUST-0169,2026-02-20,Fashion,32.96,Paid,Available,2026-02-22,2026-02-22,2026-02-26,2026-02-26,Delivered,No,On Time,No,No
+QC-00447,CUST-0517,2026-05-17,Fashion,61.08,Paid,Available,2026-05-19,2026-05-20,2026-05-25,2026-05-25,Delivered,No,On Time,Yes,Yes
+QC-00448,CUST-0410,2026-05-22,Home Appliances,71.71,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00449,CUST-0662,2026-01-27,Home Appliances,35.3,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00450,CUST-0480,2026-05-26,Fashion,40.56,Paid,Available,2026-05-27,2026-05-28,2026-05-31,2026-06-05,Delivered,No,Late,No,No
+QC-00451,CUST-0020,2026-03-17,Electronics,72.1,Paid,Available,2026-03-19,2026-03-20,2026-03-25,2026-03-25,Delivered,No,On Time,No,Yes
+QC-00452,CUST-0077,2026-04-15,Home Appliances,113.23,Pending,Available,2026-04-16,2026-04-17,2026-04-21,2026-04-21,Delivered,No,On Time,No,Yes
+QC-00453,CUST-0581,2026-05-04,Fashion,27.77,Paid,Available,2026-05-05,2026-05-06,2026-05-08,2026-05-08,Delivered,No,On Time,No,No
+QC-00454,CUST-0486,2026-05-23,Fashion,100.45,Paid,Available,2026-05-25,2026-05-27,2026-06-01,2026-06-03,Delivered,No,Late,No,No
+QC-00455,CUST-0704,2026-02-15,Fashion,234.98,Paid,Available,2026-02-19,2026-02-20,2026-02-23,2026-02-23,Delivered,No,On Time,No,No
+QC-00456,CUST-0180,2026-06-28,Home Appliances,84.41,Pending,Available,2026-07-02,2026-07-03,2026-07-08,2026-07-09,Delivered,No,Late,Yes,Yes
+QC-00457,CUST-0564,2026-04-16,Everyday Products,115.57,Paid,Available,2026-04-19,2026-04-20,2026-04-23,2026-04-23,Delivered,No,On Time,No,No
+QC-00458,CUST-0143,2026-05-06,Electronics,54.63,Paid,Available,2026-05-08,2026-05-08,2026-05-13,2026-05-13,Delivered,No,On Time,Yes,Yes
+QC-00459,CUST-0389,2026-03-14,Electronics,149.71,Paid,Available,2026-03-15,2026-03-16,2026-03-22,2026-03-22,Delivered,No,On Time,No,No
+QC-00460,CUST-0715,2026-04-04,Electronics,88.26,Paid,Available,2026-04-06,2026-04-07,2026-04-09,2026-04-09,Delivered,No,On Time,No,No
+QC-00461,CUST-0687,2026-02-13,Everyday Products,111.16,Paid,Limited,2026-02-15,2026-02-16,2026-02-21,2026-02-21,Delivered,No,On Time,No,No
+QC-00462,CUST-0525,2026-06-28,Home Appliances,62.36,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00463,CUST-0086,2026-05-14,Home Appliances,129.47,Paid,Available,2026-05-16,2026-05-16,2026-05-19,2026-05-19,Delivered,No,On Time,No,No
+QC-00464,CUST-0666,2026-02-15,Electronics,88.21,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,Yes,Yes
+QC-00465,CUST-0244,2026-06-18,Home Appliances,95.23,Paid,Available,2026-06-19,2026-06-20,2026-06-25,2026-06-25,Delivered,No,On Time,No,No
+QC-00466,CUST-0387,2026-02-12,Electronics,114.17,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00467,CUST-0312,2026-01-21,Fashion,124.09,Paid,Available,2026-01-23,2026-01-25,2026-01-27,2026-01-27,Delivered,No,On Time,No,No
+QC-00468,CUST-0315,2026-03-23,Fashion,48.93,Paid,Available,2026-03-24,2026-03-25,2026-03-28,2026-03-28,Delivered,No,On Time,No,No
+QC-00469,CUST-0030,2026-05-22,Electronics,157.81,Paid,Available,2026-05-25,2026-05-26,2026-05-29,2026-05-29,Delivered,No,On Time,Yes,No
+QC-00470,CUST-0180,2026-04-20,Home Appliances,79.83,Paid,Limited,2026-04-23,2026-04-24,2026-04-30,2026-04-30,Delivered,No,On Time,No,Yes
+QC-00471,CUST-0605,2026-01-16,Everyday Products,118.04,Paid,Available,2026-01-18,2026-01-19,2026-01-23,2026-01-24,Delivered,No,Late,No,No
+QC-00472,CUST-0249,2026-03-10,Electronics,583.34,Paid,Available,2026-03-11,2026-03-12,2026-03-18,2026-03-21,Delivered,No,Late,No,No
+QC-00473,CUST-0769,2026-05-23,Everyday Products,72.09,Paid,Available,2026-05-24,2026-05-25,2026-05-29,2026-05-31,Delivered,No,Late,No,Yes
+QC-00474,CUST-0622,2026-02-27,Fashion,116.84,Paid,Available,2026-02-28,2026-03-01,2026-03-04,2026-03-04,Delivered,No,On Time,No,No
+QC-00475,CUST-0131,2026-02-20,Everyday Products,81.78,Pending,Limited,2026-02-22,2026-02-23,2026-02-28,2026-03-02,Delivered,No,Late,No,Yes
+QC-00476,CUST-0319,2026-01-23,Electronics,183.13,Paid,Limited,2026-01-24,2026-01-25,2026-01-27,2026-01-27,Delivered,No,On Time,No,No
+QC-00477,CUST-0418,2026-04-23,Fashion,108.73,Paid,Available,2026-04-24,2026-04-25,2026-04-29,2026-04-29,Delivered,No,On Time,No,No
+QC-00478,CUST-0021,2026-06-04,Home Appliances,52.26,Paid,Available,2026-06-07,2026-06-08,2026-06-12,2026-06-13,Delivered,No,Late,No,Yes
+QC-00479,CUST-0624,2026-06-13,Everyday Products,64.13,Paid,Available,2026-06-16,2026-06-17,2026-06-21,2026-06-26,Delivered,No,Late,No,No
+QC-00480,CUST-0155,2026-04-09,Home Appliances,183.4,Paid,Available,2026-04-11,2026-04-12,2026-04-18,2026-04-18,Delivered,No,On Time,No,No
+QC-00481,CUST-0649,2026-06-05,Everyday Products,21.59,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00482,CUST-0455,2026-04-13,Electronics,191.47,Paid,Available,2026-04-14,2026-04-15,2026-04-18,2026-04-18,Delivered,No,On Time,No,No
+QC-00483,CUST-0099,2026-03-11,Electronics,396.63,Paid,Available,2026-03-13,2026-03-15,2026-03-18,2026-03-18,Delivered,No,On Time,No,No
+QC-00484,CUST-0333,2026-03-23,Fashion,37.02,Paid,Available,2026-03-26,2026-03-27,2026-03-30,2026-03-30,Delivered,No,On Time,No,No
+QC-00485,CUST-0070,2026-04-14,Everyday Products,129.06,Paid,Available,2026-04-16,2026-04-17,2026-04-22,2026-04-25,Delivered,No,Late,Yes,Yes
+QC-00486,CUST-0281,2026-01-03,Everyday Products,98.43,Paid,Available,2026-01-06,2026-01-06,2026-01-09,2026-01-09,Delivered,No,On Time,No,No
+QC-00487,CUST-0455,2026-04-04,Everyday Products,63.94,Paid,Available,2026-04-06,2026-04-07,2026-04-12,2026-04-12,Delivered,No,On Time,No,Yes
+QC-00488,CUST-0257,2026-05-18,Home Appliances,49.94,Paid,Available,2026-05-19,2026-05-20,2026-05-25,2026-05-25,Delivered,No,On Time,No,No
+QC-00489,CUST-0758,2026-03-02,Everyday Products,66.68,Paid,Available,2026-03-05,2026-03-06,2026-03-08,2026-03-08,Delivered,No,On Time,No,No
+QC-00490,CUST-0481,2026-01-16,Everyday Products,117.27,Paid,Available,2026-01-18,2026-01-19,2026-01-24,2026-01-29,Delivered,No,Late,Yes,No
+QC-00491,CUST-0321,2026-03-19,Home Appliances,97.53,Paid,Available,2026-03-21,2026-03-22,2026-03-28,2026-03-28,Delivered,No,On Time,No,No
+QC-00492,CUST-0562,2026-03-27,Fashion,278.93,Paid,Limited,2026-03-29,2026-03-30,2026-04-03,2026-04-03,Delivered,No,On Time,No,No
+QC-00493,CUST-0716,2026-06-09,Electronics,80.97,Paid,Limited,2026-06-10,2026-06-11,2026-06-15,2026-06-15,Delivered,No,On Time,No,No
+QC-00494,CUST-0730,2026-04-23,Home Appliances,53.62,Paid,Available,2026-04-25,2026-04-26,2026-04-29,2026-04-29,Delivered,No,On Time,Yes,Yes
+QC-00495,CUST-0231,2026-02-10,Everyday Products,160.23,Paid,Available,2026-02-14,2026-02-15,2026-02-19,2026-02-20,Delivered,No,Late,No,No
+QC-00496,CUST-0170,2026-03-07,Home Appliances,200.51,Paid,Available,2026-03-10,2026-03-11,2026-03-15,2026-03-16,Delivered,No,Late,No,Yes
+QC-00497,CUST-0132,2026-02-12,Electronics,86.44,Paid,Limited,2026-02-14,2026-02-15,2026-02-18,2026-02-20,Delivered,No,Late,No,No
+QC-00498,CUST-0661,2026-02-18,Home Appliances,102.42,Paid,Available,2026-02-22,2026-02-23,2026-02-26,2026-02-27,Delivered,No,Late,No,No
+QC-00499,CUST-0213,2026-06-03,Everyday Products,84.83,Paid,Available,2026-06-04,2026-06-05,2026-06-09,2026-06-09,Delivered,No,On Time,No,No
+QC-00500,CUST-0556,2026-06-10,Home Appliances,25.63,Paid,Available,2026-06-12,2026-06-14,2026-06-17,2026-06-19,Delivered,No,Late,No,No
+QC-00501,CUST-0711,2026-03-13,Everyday Products,53.8,Paid,Available,2026-03-14,2026-03-15,2026-03-20,2026-03-25,Delivered,No,Late,No,Yes
+QC-00502,CUST-0356,2026-03-05,Home Appliances,126.61,Paid,Available,2026-03-07,2026-03-09,2026-03-12,2026-03-14,Delivered,No,Late,No,No
+QC-00503,CUST-0249,2026-01-22,Everyday Products,53.44,Paid,Available,2026-01-24,2026-01-26,2026-01-31,2026-01-31,Delivered,No,On Time,No,No
+QC-00504,CUST-0521,2026-05-03,Fashion,110.44,Paid,Available,2026-05-05,2026-05-05,2026-05-07,2026-05-07,Delivered,No,On Time,No,No
+QC-00505,CUST-0039,2026-03-10,Home Appliances,71.05,Paid,Available,2026-03-12,2026-03-12,2026-03-17,2026-03-17,Delivered,No,On Time,No,No
+QC-00506,CUST-0308,2026-01-15,Fashion,49.87,Failed,Available,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00507,CUST-0687,2026-05-18,Fashion,88.74,Paid,Limited,2026-05-21,2026-05-23,2026-05-25,2026-05-25,Delivered,No,On Time,No,Yes
+QC-00508,CUST-0456,2026-01-27,Fashion,74.38,Pending,Available,2026-01-28,2026-01-28,2026-02-01,2026-02-02,Delivered,No,Late,No,Yes
+QC-00509,CUST-0652,2026-04-25,Everyday Products,66.72,Paid,Available,2026-04-27,2026-04-28,2026-05-04,2026-05-07,Delivered,No,Late,No,No
+QC-00510,CUST-0698,2026-02-17,Everyday Products,48.2,Paid,Available,2026-02-19,2026-02-20,2026-02-23,2026-02-23,Delivered,No,On Time,No,No
+QC-00511,CUST-0627,2026-05-28,Electronics,67.11,Paid,Available,2026-05-30,2026-05-31,2026-06-05,2026-06-06,Delivered,No,Late,No,No
+QC-00512,CUST-0611,2026-05-08,Home Appliances,125.1,Paid,Limited,2026-05-12,2026-05-13,2026-05-15,2026-05-15,Delivered,No,On Time,No,No
+QC-00513,CUST-0576,2026-02-12,Home Appliances,44.96,Paid,Available,2026-02-14,2026-02-15,2026-02-19,2026-02-19,Delivered,No,On Time,Yes,No
+QC-00514,CUST-0424,2026-06-15,Home Appliances,42.55,Paid,Available,2026-06-18,2026-06-19,2026-06-22,2026-06-22,Delivered,No,On Time,No,No
+QC-00515,CUST-0645,2026-05-16,Fashion,64.68,Paid,Limited,2026-05-20,2026-05-20,2026-05-24,2026-05-24,Delivered,No,On Time,No,No
+QC-00516,CUST-0630,2026-03-10,Home Appliances,92.21,Paid,Limited,2026-03-11,2026-03-12,2026-03-16,2026-03-21,Delivered,No,Late,Yes,No
+QC-00517,CUST-0360,2026-06-13,Home Appliances,117.91,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00518,CUST-0539,2026-06-12,Everyday Products,72.49,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00519,CUST-0014,2026-04-14,Fashion,91.5,Paid,Available,2026-04-16,2026-04-17,2026-04-22,2026-04-22,Delivered,No,On Time,No,No
+QC-00520,CUST-0539,2026-02-22,Everyday Products,58.14,Paid,Available,2026-02-23,2026-02-24,2026-02-27,2026-03-04,Delivered,No,Late,No,No
+QC-00521,CUST-0397,2026-04-16,Everyday Products,58.82,Paid,Available,2026-04-19,2026-04-19,2026-04-23,2026-04-23,Delivered,No,On Time,No,No
+QC-00522,CUST-0250,2026-01-17,Home Appliances,138.88,Paid,Available,2026-01-20,2026-01-21,2026-01-26,2026-01-26,Delivered,No,On Time,No,No
+QC-00523,CUST-0365,2026-04-04,Everyday Products,115.63,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00524,CUST-0110,2026-02-06,Electronics,72.8,Paid,Available,2026-02-10,2026-02-11,2026-02-14,2026-02-16,Delivered,No,Late,No,No
+QC-00525,CUST-0221,2026-06-20,Fashion,77.42,Paid,Available,2026-06-21,2026-06-22,2026-06-28,2026-06-28,Delivered,No,On Time,No,Yes
+QC-00526,CUST-0503,2026-05-17,Fashion,46.33,Paid,Available,2026-05-19,2026-05-21,2026-05-23,2026-05-23,Delivered,No,On Time,No,Yes
+QC-00527,CUST-0485,2026-04-24,Everyday Products,55.82,Paid,Available,2026-04-26,2026-04-27,2026-05-02,2026-05-03,Delivered,No,Late,No,No
+QC-00528,CUST-0446,2026-05-03,Fashion,57.25,Paid,Available,2026-05-07,2026-05-08,2026-05-10,2026-05-10,Delivered,No,On Time,No,Yes
+QC-00529,CUST-0383,2026-06-17,Fashion,104.37,Paid,Available,2026-06-19,2026-06-20,2026-06-26,2026-06-26,Delivered,No,On Time,No,Yes
+QC-00530,CUST-0559,2026-04-01,Electronics,232.47,Paid,Available,2026-04-03,2026-04-04,2026-04-09,2026-04-11,Delivered,No,Late,No,No
+QC-00531,CUST-0104,2026-02-22,Electronics,120.42,Paid,Available,2026-02-24,2026-02-25,2026-02-27,2026-02-27,Delivered,No,On Time,No,No
+QC-00532,CUST-0223,2026-06-14,Electronics,120.4,Paid,Available,2026-06-16,2026-06-18,2026-06-20,2026-06-20,Delivered,No,On Time,No,No
+QC-00533,CUST-0127,2026-06-29,Everyday Products,41.31,Paid,Available,2026-07-02,2026-07-04,2026-07-09,2026-07-10,Delivered,No,Late,No,No
+QC-00534,CUST-0616,2026-04-25,Everyday Products,166.6,Paid,Available,2026-04-27,2026-04-28,2026-05-02,2026-05-02,Delivered,No,On Time,Yes,No
+QC-00535,CUST-0652,2026-04-28,Home Appliances,80.47,Paid,Available,2026-04-29,2026-04-30,2026-05-03,2026-05-03,Delivered,No,On Time,No,No
+QC-00536,CUST-0427,2026-01-30,Electronics,183.2,Paid,Available,2026-02-02,2026-02-03,2026-02-06,2026-02-07,Delivered,No,Late,No,No
+QC-00537,CUST-0329,2026-04-22,Fashion,176.13,Paid,Available,2026-04-24,2026-04-25,2026-04-29,2026-04-29,Delivered,No,On Time,No,No
+QC-00538,CUST-0004,2026-06-01,Home Appliances,100.14,Paid,Available,2026-06-03,2026-06-04,2026-06-07,2026-06-08,Delivered,No,Late,No,No
+QC-00539,CUST-0068,2026-01-17,Electronics,231.91,Paid,Available,2026-01-18,2026-01-19,2026-01-24,2026-01-25,Delivered,No,Late,No,No
+QC-00540,CUST-0675,2026-03-11,Home Appliances,92.05,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00541,CUST-0472,2026-02-01,Fashion,88.35,Paid,Available,2026-02-03,2026-02-04,2026-02-09,2026-02-09,Delivered,No,On Time,No,No
+QC-00542,CUST-0102,2026-01-27,Everyday Products,27.02,Paid,Available,2026-01-31,2026-02-01,2026-02-03,2026-02-03,Delivered,No,On Time,Yes,Yes
+QC-00543,CUST-0196,2026-03-22,Electronics,424.43,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00544,CUST-0350,2026-01-02,Everyday Products,309.31,Paid,Available,2026-01-03,2026-01-04,2026-01-08,2026-01-08,Delivered,No,On Time,No,No
+QC-00545,CUST-0128,2026-02-01,Fashion,276.7,Paid,Available,2026-02-03,2026-02-03,2026-02-06,2026-02-06,Delivered,No,On Time,No,No
+QC-00546,CUST-0355,2026-03-13,Electronics,117.47,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00547,CUST-0153,2026-02-19,Fashion,74.57,Paid,Available,2026-02-21,2026-02-23,2026-03-01,2026-03-02,Delivered,No,Late,No,No
+QC-00548,CUST-0478,2026-05-10,Everyday Products,60.69,Paid,Available,2026-05-12,2026-05-13,2026-05-17,2026-05-18,Delivered,No,Late,No,No
+QC-00549,CUST-0564,2026-02-09,Electronics,175.52,Paid,Available,2026-02-11,2026-02-12,2026-02-17,2026-02-18,Delivered,No,Late,No,No
+QC-00550,CUST-0772,2026-06-27,Everyday Products,51.97,Paid,Available,2026-06-29,2026-06-30,2026-07-03,2026-07-03,Delivered,No,On Time,No,No
+QC-00551,CUST-0094,2026-06-22,Fashion,60.56,Paid,Available,2026-06-24,2026-06-25,2026-06-27,2026-06-27,Delivered,No,On Time,No,No
+QC-00552,CUST-0703,2026-03-03,Electronics,187.51,Paid,Available,2026-03-05,2026-03-06,2026-03-11,2026-03-11,Delivered,No,On Time,No,Yes
+QC-00553,CUST-0434,2026-06-13,Everyday Products,90.22,Paid,Available,2026-06-14,2026-06-15,2026-06-21,2026-06-21,Delivered,No,On Time,No,No
+QC-00554,CUST-0063,2026-03-27,Electronics,85.82,Paid,Limited,2026-03-30,2026-03-31,2026-04-04,2026-04-04,Delivered,No,On Time,Yes,No
+QC-00555,CUST-0487,2026-05-10,Everyday Products,94.21,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00556,CUST-0766,2026-06-09,Home Appliances,67.72,Paid,Available,2026-06-11,2026-06-12,2026-06-14,2026-06-14,Delivered,No,On Time,No,No
+QC-00557,CUST-0049,2026-05-16,Electronics,180.23,Paid,Available,2026-05-17,2026-05-18,2026-05-20,2026-05-23,Delivered,No,Late,Yes,No
+QC-00558,CUST-0186,2026-01-25,Everyday Products,46.8,Paid,Available,2026-01-27,2026-01-29,2026-02-01,2026-02-01,Delivered,No,On Time,No,No
+QC-00559,CUST-0656,2026-01-18,Everyday Products,106.2,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00560,CUST-0262,2026-03-20,Electronics,123.93,Pending,Available,2026-03-24,2026-03-25,2026-03-31,2026-03-31,Delivered,No,On Time,No,No
+QC-00561,CUST-0435,2026-06-03,Fashion,87.24,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00562,CUST-0359,2026-04-06,Electronics,217.47,Pending,Available,2026-04-10,2026-04-11,2026-04-13,2026-04-13,Delivered,No,On Time,No,No
+QC-00563,CUST-0012,2026-06-08,Fashion,98.42,Paid,Available,2026-06-11,2026-06-12,2026-06-15,2026-06-15,Delivered,No,On Time,No,No
+QC-00564,CUST-0617,2026-04-27,Fashion,93.44,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00565,CUST-0265,2026-04-12,Home Appliances,98.11,Paid,Available,2026-04-13,2026-04-13,2026-04-16,2026-04-16,Delivered,No,On Time,No,No
+QC-00566,CUST-0712,2026-01-06,Everyday Products,141.61,Paid,Limited,2026-01-08,2026-01-09,2026-01-14,2026-01-15,Delivered,No,Late,No,No
+QC-00567,CUST-0374,2026-01-24,Fashion,86.55,Paid,Available,2026-01-28,2026-01-29,2026-01-31,2026-01-31,Delivered,No,On Time,No,No
+QC-00568,CUST-0421,2026-02-28,Electronics,121.47,Paid,Available,2026-03-03,2026-03-04,2026-03-07,2026-03-07,Delivered,No,On Time,No,No
+QC-00569,CUST-0592,2026-05-29,Electronics,183.8,Paid,Available,2026-05-30,2026-05-31,2026-06-05,2026-06-05,Delivered,No,On Time,No,Yes
+QC-00570,CUST-0327,2026-04-28,Home Appliances,93.21,Paid,Available,2026-04-30,2026-05-02,2026-05-06,2026-05-06,Delivered,No,On Time,No,Yes
+QC-00571,CUST-0630,2026-06-10,Everyday Products,100.23,Paid,Available,2026-06-12,2026-06-13,2026-06-18,2026-06-18,Delivered,No,On Time,No,Yes
+QC-00572,CUST-0240,2026-04-21,Home Appliances,66.04,Paid,Available,2026-04-22,2026-04-23,2026-04-27,2026-04-27,Delivered,No,On Time,No,No
+QC-00573,CUST-0541,2026-02-18,Fashion,53.89,Paid,Available,2026-02-20,2026-02-21,2026-02-25,2026-02-26,Delivered,No,Late,Yes,No
+QC-00574,CUST-0260,2026-01-05,Everyday Products,71.37,Paid,Available,2026-01-09,2026-01-10,2026-01-15,2026-01-16,Delivered,No,Late,Yes,No
+QC-00575,CUST-0258,2026-02-04,Electronics,139.34,Paid,Limited,2026-02-05,2026-02-06,2026-02-12,2026-02-12,Delivered,No,On Time,No,No
+QC-00576,CUST-0298,2026-02-25,Everyday Products,86.14,Pending,Available,2026-02-27,2026-02-28,2026-03-02,2026-03-02,Delivered,No,On Time,No,No
+QC-00577,CUST-0267,2026-05-03,Everyday Products,71.46,Paid,Limited,2026-05-06,2026-05-06,2026-05-10,2026-05-11,Delivered,No,Late,No,No
+QC-00578,CUST-0725,2026-03-06,Fashion,42.78,Paid,Available,2026-03-10,2026-03-10,2026-03-15,2026-03-15,Delivered,No,On Time,No,No
+QC-00579,CUST-0167,2026-02-24,Everyday Products,63.96,Paid,Available,2026-02-26,2026-02-27,2026-03-01,2026-03-04,Delivered,No,Late,No,No
+QC-00580,CUST-0530,2026-01-04,Home Appliances,113.82,Paid,Available,2026-01-06,2026-01-06,2026-01-09,2026-01-09,Delivered,No,On Time,No,No
+QC-00581,CUST-0272,2026-05-03,Home Appliances,55.24,Paid,Available,2026-05-04,2026-05-05,2026-05-10,2026-05-10,Delivered,No,On Time,No,No
+QC-00582,CUST-0113,2026-02-14,Home Appliances,31.13,Paid,Available,2026-02-16,2026-02-18,2026-02-23,2026-02-23,Delivered,No,On Time,No,No
+QC-00583,CUST-0002,2026-03-01,Fashion,20.31,Paid,Available,2026-03-04,2026-03-04,2026-03-08,2026-03-08,Delivered,No,On Time,No,No
+QC-00584,CUST-0616,2026-06-28,Fashion,70.37,Paid,Available,2026-07-01,2026-07-02,2026-07-04,2026-07-06,Delivered,No,Late,No,No
+QC-00585,CUST-0746,2026-05-14,Home Appliances,50.01,Paid,Limited,2026-05-16,2026-05-17,2026-05-20,2026-05-21,Delivered,No,Late,No,No
+QC-00586,CUST-0677,2026-06-25,Electronics,59.18,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00587,CUST-0416,2026-03-25,Home Appliances,183.26,Paid,Available,2026-03-27,2026-03-28,2026-04-01,2026-04-01,Delivered,No,On Time,No,Yes
+QC-00588,CUST-0624,2026-05-30,Everyday Products,52.64,Paid,Limited,2026-06-01,2026-06-02,2026-06-04,2026-06-04,Delivered,No,On Time,No,No
+QC-00589,CUST-0692,2026-04-03,Everyday Products,68.32,Paid,Available,2026-04-05,2026-04-07,2026-04-11,2026-04-11,Delivered,No,On Time,No,Yes
+QC-00590,CUST-0382,2026-01-09,Electronics,330.16,Paid,Available,2026-01-11,2026-01-11,2026-01-17,2026-01-22,Delivered,No,Late,No,Yes
+QC-00591,CUST-0774,2026-03-17,Everyday Products,49.36,Paid,Available,2026-03-19,2026-03-20,2026-03-24,2026-03-24,Delivered,No,On Time,No,Yes
+QC-00592,CUST-0599,2026-06-24,Everyday Products,71.02,Paid,Available,2026-06-27,2026-06-28,2026-06-30,2026-06-30,Delivered,No,On Time,No,No
+QC-00593,CUST-0367,2026-06-06,Home Appliances,37.82,Paid,Limited,2026-06-10,2026-06-11,2026-06-14,2026-06-16,Delivered,No,Late,No,Yes
+QC-00594,CUST-0779,2026-06-10,Electronics,127.18,Paid,Available,2026-06-12,2026-06-13,2026-06-17,2026-06-17,Delivered,No,On Time,Yes,Yes
+QC-00595,CUST-0396,2026-06-01,Home Appliances,321.97,Paid,Available,2026-06-02,2026-06-03,2026-06-05,2026-06-10,Delivered,No,Late,Yes,Yes
+QC-00596,CUST-0258,2026-04-29,Home Appliances,70.45,Paid,Available,2026-05-01,2026-05-03,2026-05-05,2026-05-06,Delivered,No,Late,No,No
+QC-00597,CUST-0011,2026-02-20,Everyday Products,45.03,Paid,Available,2026-02-22,2026-02-23,2026-02-27,2026-02-27,Delivered,No,On Time,No,No
+QC-00598,CUST-0424,2026-02-24,Home Appliances,86.0,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00599,CUST-0046,2026-02-01,Everyday Products,50.01,Pending,Available,2026-02-05,2026-02-06,2026-02-10,2026-02-11,Delivered,No,Late,No,No
+QC-00600,CUST-0727,2026-02-14,Electronics,103.6,Pending,Available,2026-02-15,2026-02-16,2026-02-21,2026-02-22,Delivered,No,Late,Yes,No
+QC-00601,CUST-0554,2026-03-06,Home Appliances,44.81,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00602,CUST-0119,2026-04-13,Electronics,130.61,Paid,Available,2026-04-15,2026-04-16,2026-04-18,2026-04-18,Delivered,No,On Time,No,Yes
+QC-00603,CUST-0443,2026-02-23,Home Appliances,236.94,Paid,Available,2026-02-24,2026-02-25,2026-03-01,2026-03-01,Delivered,No,On Time,No,No
+QC-00604,CUST-0394,2026-06-05,Home Appliances,53.03,Paid,Available,2026-06-06,2026-06-06,2026-06-09,2026-06-14,Delivered,No,Late,Yes,No
+QC-00605,CUST-0727,2026-04-17,Home Appliances,54.3,Paid,Limited,2026-04-19,2026-04-20,2026-04-24,2026-04-24,Delivered,No,On Time,No,No
+QC-00606,CUST-0003,2026-02-17,Home Appliances,62.57,Paid,Available,2026-02-19,2026-02-19,2026-02-24,2026-02-24,Delivered,No,On Time,No,No
+QC-00607,CUST-0224,2026-02-23,Fashion,48.17,Paid,Available,2026-02-24,2026-02-24,2026-02-26,2026-03-03,Delivered,No,Late,Yes,Yes
+QC-00608,CUST-0080,2026-01-03,Electronics,207.61,Paid,Available,2026-01-06,2026-01-07,2026-01-10,2026-01-10,Delivered,No,On Time,Yes,No
+QC-00609,CUST-0181,2026-01-23,Fashion,294.93,Paid,Available,2026-01-25,2026-01-26,2026-01-31,2026-01-31,Delivered,No,On Time,No,No
+QC-00610,CUST-0726,2026-03-29,Electronics,59.45,Paid,Available,2026-03-30,2026-03-31,2026-04-05,2026-04-06,Delivered,No,Late,Yes,Yes
+QC-00611,CUST-0634,2026-01-27,Home Appliances,157.62,Paid,Available,2026-01-30,2026-02-01,2026-02-06,2026-02-06,Delivered,No,On Time,No,No
+QC-00612,CUST-0106,2026-02-24,Everyday Products,138.06,Paid,Available,2026-02-26,2026-02-28,2026-03-03,2026-03-03,Delivered,No,On Time,No,Yes
+QC-00613,CUST-0297,2026-05-07,Electronics,119.46,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00614,CUST-0111,2026-01-11,Fashion,29.86,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00615,CUST-0235,2026-04-02,Everyday Products,282.61,Paid,Available,2026-04-05,2026-04-07,2026-04-10,2026-04-11,Delivered,No,Late,No,No
+QC-00616,CUST-0712,2026-05-02,Electronics,107.76,Paid,Available,2026-05-04,2026-05-06,2026-05-08,2026-05-08,Delivered,No,On Time,No,No
+QC-00617,CUST-0108,2026-03-09,Electronics,206.25,Paid,Available,2026-03-10,2026-03-11,2026-03-15,2026-03-20,Delivered,No,Late,No,No
+QC-00618,CUST-0604,2026-05-16,Electronics,143.36,Paid,Available,2026-05-18,2026-05-18,2026-05-23,2026-05-25,Delivered,No,Late,No,No
+QC-00619,CUST-0038,2026-05-01,Everyday Products,121.16,Paid,Available,2026-05-02,2026-05-03,2026-05-07,2026-05-07,Delivered,No,On Time,No,No
+QC-00620,CUST-0452,2026-02-03,Fashion,95.71,Paid,Available,2026-02-04,2026-02-05,2026-02-10,2026-02-11,Delivered,No,Late,No,No
+QC-00621,CUST-0775,2026-06-11,Electronics,335.7,Paid,Available,2026-06-13,2026-06-14,2026-06-16,2026-06-16,Delivered,No,On Time,No,No
+QC-00622,CUST-0419,2026-06-09,Home Appliances,52.58,Paid,Available,2026-06-13,2026-06-14,2026-06-19,2026-06-21,Delivered,No,Late,No,No
+QC-00623,CUST-0571,2026-06-15,Home Appliances,97.68,Paid,Available,2026-06-17,2026-06-17,2026-06-23,2026-06-25,Delivered,No,Late,No,No
+QC-00624,CUST-0195,2026-06-18,Everyday Products,184.81,Paid,Available,2026-06-19,2026-06-20,2026-06-22,2026-06-22,Delivered,No,On Time,No,No
+QC-00625,CUST-0425,2026-01-31,Electronics,125.69,Paid,Available,2026-02-03,2026-02-04,2026-02-08,2026-02-09,Delivered,No,Late,Yes,No
+QC-00626,CUST-0154,2026-02-17,Home Appliances,78.35,Paid,Available,2026-02-18,2026-02-19,2026-02-22,2026-02-22,Delivered,No,On Time,No,No
+QC-00627,CUST-0655,2026-04-02,Home Appliances,132.9,Paid,Available,2026-04-05,2026-04-06,2026-04-10,2026-04-10,Delivered,No,On Time,No,Yes
+QC-00628,CUST-0622,2026-02-22,Fashion,301.37,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00629,CUST-0734,2026-06-25,Everyday Products,192.1,Paid,Available,2026-06-26,2026-06-27,2026-06-29,2026-06-29,Delivered,No,On Time,No,No
+QC-00630,CUST-0071,2026-01-27,Electronics,48.14,Paid,Available,2026-01-29,2026-01-30,2026-02-04,2026-02-05,Delivered,No,Late,Yes,Yes
+QC-00631,CUST-0423,2026-05-28,Everyday Products,139.63,Paid,Limited,2026-05-30,2026-05-31,2026-06-03,2026-06-05,Delivered,No,Late,No,No
+QC-00632,CUST-0452,2026-04-23,Everyday Products,98.26,Paid,Available,2026-04-25,2026-04-27,2026-04-30,2026-04-30,Delivered,No,On Time,No,No
+QC-00633,CUST-0001,2026-01-11,Fashion,41.93,Paid,Available,2026-01-13,2026-01-15,2026-01-17,2026-01-19,Delivered,No,Late,Yes,No
+QC-00634,CUST-0097,2026-05-28,Home Appliances,89.53,Paid,Limited,2026-05-31,2026-06-01,2026-06-04,2026-06-04,Delivered,No,On Time,No,No
+QC-00635,CUST-0277,2026-03-13,Fashion,62.48,Paid,Limited,2026-03-15,2026-03-16,2026-03-20,2026-03-20,Delivered,No,On Time,No,No
+QC-00636,CUST-0537,2026-03-22,Everyday Products,105.75,Paid,Available,2026-03-26,2026-03-27,2026-03-30,2026-04-02,Delivered,No,Late,No,No
+QC-00637,CUST-0211,2026-04-08,Fashion,107.31,Paid,Available,2026-04-12,2026-04-14,2026-04-18,2026-04-21,Delivered,No,Late,No,No
+QC-00638,CUST-0164,2026-06-28,Home Appliances,74.46,Paid,Available,2026-07-01,2026-07-02,2026-07-06,2026-07-08,Delivered,No,Late,No,No
+QC-00639,CUST-0032,2026-05-12,Home Appliances,51.67,Paid,Available,2026-05-14,2026-05-14,2026-05-19,2026-05-19,Delivered,No,On Time,No,No
+QC-00640,CUST-0198,2026-05-05,Electronics,72.99,Paid,Available,2026-05-07,2026-05-08,2026-05-12,2026-05-14,Delivered,No,Late,No,No
+QC-00641,CUST-0396,2026-03-16,Everyday Products,40.7,Pending,Available,2026-03-17,2026-03-18,2026-03-22,2026-03-22,Delivered,No,On Time,No,Yes
+QC-00642,CUST-0369,2026-04-15,Electronics,80.14,Paid,Available,2026-04-18,2026-04-19,2026-04-21,2026-04-21,Delivered,No,On Time,No,No
+QC-00643,CUST-0011,2026-05-26,Everyday Products,167.74,Paid,Limited,2026-05-29,2026-05-30,2026-06-02,2026-06-03,Delivered,No,Late,No,No
+QC-00644,CUST-0591,2026-06-09,Home Appliances,67.57,Paid,Available,2026-06-12,2026-06-13,2026-06-17,2026-06-19,Delivered,No,Late,No,No
+QC-00645,CUST-0225,2026-01-15,Electronics,97.26,Paid,Limited,2026-01-16,2026-01-16,2026-01-18,2026-01-18,Delivered,No,On Time,Yes,No
+QC-00646,CUST-0349,2026-04-10,Fashion,76.47,Paid,Available,2026-04-12,2026-04-14,2026-04-16,2026-04-17,Delivered,No,Late,No,No
+QC-00647,CUST-0096,2026-06-21,Home Appliances,121.83,Paid,Available,2026-06-24,2026-06-25,2026-06-29,2026-06-29,Delivered,No,On Time,No,No
+QC-00648,CUST-0552,2026-03-02,Home Appliances,42.96,Paid,Available,2026-03-04,2026-03-05,2026-03-09,2026-03-12,Delivered,No,Late,No,No
+QC-00649,CUST-0557,2026-06-06,Electronics,300.06,Paid,Available,2026-06-07,2026-06-08,2026-06-12,2026-06-14,Delivered,No,Late,No,No
+QC-00650,CUST-0707,2026-04-28,Electronics,194.77,Paid,Available,2026-04-30,2026-05-01,2026-05-03,2026-05-03,Delivered,No,On Time,Yes,No
+QC-00651,CUST-0476,2026-01-14,Fashion,99.04,Paid,Available,2026-01-18,2026-01-18,2026-01-23,2026-01-23,Delivered,No,On Time,Yes,Yes
+QC-00652,CUST-0141,2026-04-19,Home Appliances,66.99,Paid,Available,2026-04-21,2026-04-22,2026-04-25,2026-04-30,Delivered,No,Late,No,No
+QC-00653,CUST-0566,2026-04-12,Fashion,78.01,Paid,Limited,2026-04-16,2026-04-17,2026-04-19,2026-04-19,Delivered,No,On Time,No,No
+QC-00654,CUST-0700,2026-05-10,Home Appliances,168.0,Paid,Available,2026-05-11,2026-05-12,2026-05-17,2026-05-18,Delivered,No,Late,No,Yes
+QC-00655,CUST-0603,2026-01-29,Electronics,41.32,Paid,Limited,2026-02-01,2026-02-01,2026-02-06,2026-02-07,Delivered,No,Late,No,No
+QC-00656,CUST-0372,2026-05-27,Everyday Products,51.49,Paid,Available,2026-05-31,2026-05-31,2026-06-04,2026-06-04,Delivered,No,On Time,No,Yes
+QC-00657,CUST-0193,2026-01-04,Fashion,95.4,Paid,Available,2026-01-07,2026-01-09,2026-01-12,2026-01-12,Delivered,No,On Time,Yes,No
+QC-00658,CUST-0369,2026-02-28,Fashion,229.05,Paid,Available,2026-03-04,2026-03-05,2026-03-10,2026-03-10,Delivered,No,On Time,No,No
+QC-00659,CUST-0067,2026-06-16,Everyday Products,36.07,Paid,Available,2026-06-17,2026-06-18,2026-06-22,2026-06-22,Delivered,No,On Time,No,No
+QC-00660,CUST-0639,2026-02-22,Fashion,28.39,Paid,Available,2026-02-25,2026-02-27,2026-03-02,2026-03-02,Delivered,No,On Time,No,No
+QC-00661,CUST-0548,2026-01-14,Home Appliances,151.38,Paid,Available,2026-01-16,2026-01-16,2026-01-21,2026-01-23,Delivered,No,Late,No,No
+QC-00662,CUST-0569,2026-05-20,Electronics,80.53,Paid,Available,2026-05-22,2026-05-23,2026-05-26,2026-05-31,Delivered,No,Late,No,No
+QC-00663,CUST-0232,2026-01-24,Home Appliances,49.85,Paid,Available,2026-01-27,2026-01-28,2026-02-02,2026-02-02,Delivered,No,On Time,No,No
+QC-00664,CUST-0486,2026-05-29,Home Appliances,96.4,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00665,CUST-0313,2026-03-15,Electronics,74.77,Paid,Available,2026-03-17,2026-03-17,2026-03-21,2026-03-22,Delivered,No,Late,No,No
+QC-00666,CUST-0275,2026-04-11,Fashion,62.72,Paid,Available,2026-04-14,2026-04-15,2026-04-18,2026-04-18,Delivered,No,On Time,No,No
+QC-00667,CUST-0403,2026-03-19,Everyday Products,151.87,Paid,Available,2026-03-22,2026-03-23,2026-03-28,2026-04-02,Delivered,No,Late,No,Yes
+QC-00668,CUST-0213,2026-06-14,Electronics,82.36,Paid,Available,2026-06-18,2026-06-19,2026-06-24,2026-06-25,Delivered,No,Late,No,No
+QC-00669,CUST-0127,2026-05-09,Home Appliances,97.98,Paid,Available,2026-05-11,2026-05-13,2026-05-18,2026-05-21,Delivered,No,Late,No,No
+QC-00670,CUST-0695,2026-03-14,Home Appliances,136.73,Paid,Available,2026-03-15,2026-03-16,2026-03-19,2026-03-20,Delivered,No,Late,No,No
+QC-00671,CUST-0074,2026-03-31,Everyday Products,52.78,Pending,Available,2026-04-02,2026-04-03,2026-04-07,2026-04-07,Delivered,No,On Time,Yes,No
+QC-00672,CUST-0324,2026-03-31,Everyday Products,21.94,Paid,Available,2026-04-04,2026-04-05,2026-04-10,2026-04-11,Delivered,No,Late,No,Yes
+QC-00673,CUST-0306,2026-06-09,Home Appliances,161.3,Paid,Available,2026-06-10,2026-06-11,2026-06-15,2026-06-16,Delivered,No,Late,No,No
+QC-00674,CUST-0719,2026-01-06,Fashion,40.52,Paid,Available,2026-01-07,2026-01-08,2026-01-10,2026-01-11,Delivered,No,Late,No,No
+QC-00675,CUST-0070,2026-06-22,Electronics,86.72,Paid,Available,2026-06-25,2026-06-26,2026-06-29,2026-06-29,Delivered,No,On Time,No,No
+QC-00676,CUST-0775,2026-01-28,Home Appliances,80.27,Paid,Available,2026-01-30,2026-01-31,2026-02-04,2026-02-04,Delivered,No,On Time,No,No
+QC-00677,CUST-0093,2026-03-09,Everyday Products,122.96,Paid,Available,2026-03-12,2026-03-13,2026-03-16,2026-03-18,Delivered,No,Late,No,No
+QC-00678,CUST-0670,2026-04-22,Fashion,66.16,Paid,Available,2026-04-24,2026-04-25,2026-04-27,2026-04-27,Delivered,No,On Time,No,No
+QC-00679,CUST-0554,2026-03-05,Fashion,87.31,Paid,Available,2026-03-07,2026-03-08,2026-03-10,2026-03-10,Delivered,No,On Time,No,No
+QC-00680,CUST-0031,2026-06-05,Electronics,155.62,Paid,Available,2026-06-06,2026-06-08,2026-06-10,2026-06-11,Delivered,No,Late,No,No
+QC-00681,CUST-0207,2026-05-06,Home Appliances,84.53,Paid,Available,2026-05-08,2026-05-10,2026-05-13,2026-05-13,Delivered,No,On Time,No,No
+QC-00682,CUST-0642,2026-02-11,Electronics,102.01,Paid,Available,2026-02-13,2026-02-15,2026-02-18,2026-02-18,Delivered,No,On Time,No,No
+QC-00683,CUST-0511,2026-02-25,Home Appliances,96.58,Paid,Limited,2026-02-27,2026-02-28,2026-03-04,2026-03-04,Delivered,No,On Time,No,No
+QC-00684,CUST-0700,2026-06-25,Everyday Products,63.31,Paid,Available,2026-06-28,2026-06-29,2026-07-04,2026-07-04,Delivered,No,On Time,No,No
+QC-00685,CUST-0554,2026-04-18,Home Appliances,89.68,Pending,Available,2026-04-19,2026-04-20,2026-04-24,2026-04-24,Delivered,No,On Time,No,No
+QC-00686,CUST-0044,2026-01-15,Fashion,62.48,Paid,Available,2026-01-16,2026-01-17,2026-01-21,2026-01-21,Delivered,No,On Time,No,No
+QC-00687,CUST-0693,2026-02-12,Home Appliances,90.6,Paid,Available,2026-02-13,2026-02-14,2026-02-18,2026-02-18,Delivered,No,On Time,No,Yes
+QC-00688,CUST-0702,2026-02-12,Everyday Products,40.16,Pending,Available,2026-02-13,2026-02-14,2026-02-16,2026-02-18,Delivered,No,Late,No,No
+QC-00689,CUST-0707,2026-01-26,Everyday Products,45.39,Paid,Available,2026-01-29,2026-01-30,2026-02-04,2026-02-09,Delivered,No,Late,No,No
+QC-00690,CUST-0064,2026-02-03,Everyday Products,31.96,Paid,Available,2026-02-04,2026-02-05,2026-02-08,2026-02-08,Delivered,No,On Time,No,Yes
+QC-00691,CUST-0207,2026-04-22,Home Appliances,60.79,Paid,Limited,2026-04-23,2026-04-24,2026-04-28,2026-04-28,Delivered,No,On Time,Yes,No
+QC-00692,CUST-0569,2026-04-08,Home Appliances,44.29,Paid,Available,2026-04-09,2026-04-10,2026-04-14,2026-04-14,Delivered,No,On Time,No,No
+QC-00693,CUST-0551,2026-04-18,Home Appliances,105.23,Paid,Limited,2026-04-22,2026-04-23,2026-04-28,2026-04-28,Delivered,No,On Time,Yes,No
+QC-00694,CUST-0777,2026-01-29,Electronics,69.38,Paid,Limited,2026-02-01,2026-02-02,2026-02-04,2026-02-04,Delivered,No,On Time,No,No
+QC-00695,CUST-0444,2026-05-21,Electronics,55.67,Paid,Available,2026-05-23,2026-05-25,2026-05-28,2026-05-28,Delivered,No,On Time,No,No
+QC-00696,CUST-0699,2026-01-10,Everyday Products,65.4,Paid,Available,2026-01-11,2026-01-12,2026-01-17,2026-01-17,Delivered,No,On Time,Yes,No
+QC-00697,CUST-0659,2026-02-20,Electronics,380.18,Paid,Available,2026-02-22,2026-02-23,2026-02-26,2026-02-26,Delivered,No,On Time,Yes,No
+QC-00698,CUST-0676,2026-05-25,Electronics,263.93,Paid,Limited,2026-05-27,2026-05-27,2026-06-01,2026-06-01,Delivered,No,On Time,No,Yes
+QC-00699,CUST-0414,2026-06-28,Everyday Products,40.46,Paid,Available,2026-07-02,2026-07-04,2026-07-07,2026-07-07,Delivered,No,On Time,No,No
+QC-00700,CUST-0731,2026-05-05,Electronics,68.93,Paid,Available,2026-05-07,2026-05-08,2026-05-11,2026-05-14,Delivered,No,Late,No,No
+QC-00701,CUST-0125,2026-04-16,Home Appliances,87.46,Paid,Available,2026-04-18,2026-04-20,2026-04-23,2026-04-24,Delivered,No,Late,No,No
+QC-00702,CUST-0121,2026-04-05,Home Appliances,111.23,Paid,Available,2026-04-08,2026-04-09,2026-04-13,2026-04-13,Delivered,No,On Time,No,No
+QC-00703,CUST-0433,2026-02-25,Fashion,138.83,Paid,Available,2026-02-27,2026-02-28,2026-03-03,2026-03-03,Delivered,No,On Time,Yes,No
+QC-00704,CUST-0661,2026-01-02,Fashion,85.81,Paid,Available,2026-01-03,2026-01-04,2026-01-07,2026-01-07,Delivered,No,On Time,No,No
+QC-00705,CUST-0285,2026-03-13,Fashion,69.45,Paid,Available,2026-03-16,2026-03-17,2026-03-20,2026-03-25,Delivered,No,Late,No,No
+QC-00706,CUST-0472,2026-06-27,Fashion,213.07,Paid,Available,2026-06-30,2026-07-01,2026-07-06,2026-07-08,Delivered,No,Late,No,No
+QC-00707,CUST-0125,2026-01-03,Electronics,173.18,Paid,Available,2026-01-05,2026-01-06,2026-01-11,2026-01-11,Delivered,No,On Time,Yes,No
+QC-00708,CUST-0758,2026-02-15,Electronics,205.78,Paid,Available,2026-02-16,2026-02-17,2026-02-22,2026-02-25,Delivered,No,Late,No,No
+QC-00709,CUST-0360,2026-04-27,Everyday Products,76.6,Paid,Available,2026-04-28,2026-04-29,2026-05-04,2026-05-05,Delivered,No,Late,No,No
+QC-00710,CUST-0404,2026-04-28,Fashion,92.73,Paid,Available,2026-04-30,2026-05-02,2026-05-06,2026-05-06,Delivered,No,On Time,Yes,No
+QC-00711,CUST-0204,2026-05-20,Fashion,51.71,Paid,Available,2026-05-22,2026-05-24,2026-05-27,2026-05-27,Delivered,No,On Time,No,No
+QC-00712,CUST-0184,2026-06-19,Home Appliances,44.8,Paid,Available,2026-06-20,2026-06-21,2026-06-26,2026-06-26,Delivered,No,On Time,No,No
+QC-00713,CUST-0769,2026-02-06,Home Appliances,139.36,Paid,Available,2026-02-09,2026-02-11,2026-02-14,2026-02-19,Delivered,No,Late,Yes,No
+QC-00714,CUST-0294,2026-05-19,Everyday Products,92.03,Paid,Available,2026-05-22,2026-05-23,2026-05-27,2026-05-27,Delivered,No,On Time,No,No
+QC-00715,CUST-0447,2026-06-15,Everyday Products,32.08,Paid,Available,2026-06-18,2026-06-19,2026-06-23,2026-06-25,Delivered,No,Late,No,Yes
+QC-00716,CUST-0206,2026-05-21,Everyday Products,79.21,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00717,CUST-0407,2026-04-24,Electronics,95.64,Paid,Available,2026-04-27,2026-04-28,2026-05-02,2026-05-02,Delivered,No,On Time,No,No
+QC-00718,CUST-0221,2026-05-06,Everyday Products,75.13,Paid,Limited,2026-05-10,2026-05-11,2026-05-13,2026-05-13,Delivered,No,On Time,No,No
+QC-00719,CUST-0269,2026-03-21,Everyday Products,25.61,Paid,Available,2026-03-24,2026-03-25,2026-03-28,2026-03-28,Delivered,No,On Time,No,No
+QC-00720,CUST-0732,2026-03-27,Home Appliances,440.26,Paid,Available,2026-03-30,2026-03-30,2026-04-03,2026-04-03,Delivered,No,On Time,No,Yes
+QC-00721,CUST-0750,2026-04-18,Fashion,108.74,Paid,Available,2026-04-20,2026-04-22,2026-04-27,2026-04-27,Delivered,No,On Time,Yes,Yes
+QC-00722,CUST-0200,2026-02-28,Home Appliances,42.61,Paid,Limited,2026-03-02,2026-03-03,2026-03-06,2026-03-09,Delivered,No,Late,No,No
+QC-00723,CUST-0192,2026-06-09,Home Appliances,68.97,Paid,Available,2026-06-11,2026-06-12,2026-06-15,2026-06-15,Delivered,No,On Time,No,Yes
+QC-00724,CUST-0472,2026-01-09,Electronics,160.73,Paid,Available,2026-01-13,2026-01-14,2026-01-16,2026-01-17,Delivered,No,Late,No,No
+QC-00725,CUST-0226,2026-01-23,Fashion,109.47,Paid,Available,2026-01-25,2026-01-26,2026-01-29,2026-01-29,Delivered,No,On Time,No,Yes
+QC-00726,CUST-0638,2026-04-15,Fashion,215.91,Paid,Limited,2026-04-18,2026-04-19,2026-04-21,2026-04-22,Delivered,No,Late,No,No
+QC-00727,CUST-0478,2026-06-15,Everyday Products,62.47,Paid,Available,2026-06-18,2026-06-19,2026-06-24,2026-06-24,Delivered,No,On Time,No,No
+QC-00728,CUST-0044,2026-05-09,Everyday Products,38.81,Paid,Available,2026-05-11,2026-05-12,2026-05-17,2026-05-17,Delivered,No,On Time,No,No
+QC-00729,CUST-0738,2026-05-10,Home Appliances,156.9,Paid,Available,2026-05-14,2026-05-15,2026-05-19,2026-05-19,Delivered,No,On Time,Yes,No
+QC-00730,CUST-0711,2026-02-12,Home Appliances,62.4,Paid,Available,2026-02-15,2026-02-16,2026-02-18,2026-02-18,Delivered,No,On Time,Yes,Yes
+QC-00731,CUST-0646,2026-01-17,Electronics,145.99,Pending,Available,2026-01-18,2026-01-19,2026-01-23,2026-01-24,Delivered,No,Late,No,Yes
+QC-00732,CUST-0283,2026-01-23,Electronics,202.3,Paid,Available,2026-01-25,2026-01-26,2026-01-30,2026-01-30,Delivered,No,On Time,No,No
+QC-00733,CUST-0345,2026-02-02,Everyday Products,99.43,Pending,Available,2026-02-06,2026-02-08,2026-02-13,2026-02-14,Delivered,No,Late,No,Yes
+QC-00734,CUST-0780,2026-06-15,Electronics,153.44,Paid,Available,2026-06-18,2026-06-19,2026-06-24,2026-06-24,Delivered,No,On Time,No,No
+QC-00735,CUST-0538,2026-02-12,Everyday Products,74.08,Paid,Available,2026-02-13,2026-02-14,2026-02-17,2026-02-17,Delivered,No,On Time,No,Yes
+QC-00736,CUST-0763,2026-05-13,Everyday Products,47.35,Paid,Available,2026-05-15,2026-05-16,2026-05-20,2026-05-25,Delivered,No,Late,No,No
+QC-00737,CUST-0429,2026-05-25,Home Appliances,64.49,Paid,Available,2026-05-27,2026-05-27,2026-05-31,2026-05-31,Delivered,No,On Time,No,Yes
+QC-00738,CUST-0123,2026-02-22,Electronics,114.34,Paid,Available,2026-02-23,2026-02-25,2026-03-01,2026-03-01,Delivered,No,On Time,No,Yes
+QC-00739,CUST-0123,2026-04-15,Home Appliances,61.58,Paid,Available,2026-04-16,2026-04-17,2026-04-20,2026-04-20,Delivered,No,On Time,No,No
+QC-00740,CUST-0535,2026-01-19,Electronics,435.52,Paid,Available,2026-01-21,2026-01-22,2026-01-25,2026-01-25,Delivered,No,On Time,No,No
+QC-00741,CUST-0254,2026-06-26,Fashion,34.84,Paid,Available,2026-06-29,2026-06-29,2026-07-03,2026-07-06,Delivered,No,Late,No,No
+QC-00742,CUST-0591,2026-03-05,Home Appliances,15.86,Paid,Available,2026-03-08,2026-03-09,2026-03-12,2026-03-15,Delivered,No,Late,No,No
+QC-00743,CUST-0232,2026-01-14,Home Appliances,55.4,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00744,CUST-0629,2026-05-27,Home Appliances,98.34,Paid,Available,2026-05-31,2026-05-31,2026-06-02,2026-06-02,Delivered,No,On Time,No,No
+QC-00745,CUST-0014,2026-03-29,Home Appliances,36.09,Paid,Available,2026-03-31,2026-04-01,2026-04-06,2026-04-08,Delivered,No,Late,No,Yes
+QC-00746,CUST-0175,2026-03-01,Home Appliances,100.73,Pending,Available,2026-03-02,2026-03-03,2026-03-06,2026-03-08,Delivered,No,Late,No,No
+QC-00747,CUST-0493,2026-02-26,Home Appliances,64.21,Paid,Available,2026-02-27,2026-02-28,2026-03-03,2026-03-03,Delivered,No,On Time,Yes,Yes
+QC-00748,CUST-0471,2026-03-10,Home Appliances,113.52,Paid,Available,2026-03-14,2026-03-16,2026-03-19,2026-03-19,Delivered,No,On Time,No,Yes
+QC-00749,CUST-0563,2026-02-11,Electronics,240.65,Paid,Available,2026-02-14,2026-02-15,2026-02-18,2026-02-18,Delivered,No,On Time,No,No
+QC-00750,CUST-0273,2026-01-02,Fashion,52.52,Paid,Available,2026-01-04,2026-01-05,2026-01-08,2026-01-09,Delivered,No,Late,No,No
+QC-00751,CUST-0408,2026-04-09,Home Appliances,165.26,Failed,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00752,CUST-0096,2026-04-20,Electronics,76.79,Paid,Limited,2026-04-23,2026-04-24,2026-04-27,2026-04-28,Delivered,No,Late,No,No
+QC-00753,CUST-0573,2026-06-05,Home Appliances,39.99,Paid,Limited,2026-06-07,2026-06-07,2026-06-09,2026-06-09,Delivered,No,On Time,No,No
+QC-00754,CUST-0757,2026-04-18,Electronics,175.75,Paid,Available,2026-04-20,2026-04-21,2026-04-25,2026-04-25,Delivered,No,On Time,No,No
+QC-00755,CUST-0072,2026-01-18,Electronics,121.36,Paid,Available,2026-01-19,2026-01-20,2026-01-23,2026-01-23,Delivered,No,On Time,Yes,Yes
+QC-00756,CUST-0017,2026-06-09,Electronics,226.42,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00757,CUST-0642,2026-05-05,Electronics,187.54,Paid,Available,2026-05-06,2026-05-07,2026-05-11,2026-05-11,Delivered,No,On Time,Yes,No
+QC-00758,CUST-0650,2026-04-03,Home Appliances,40.32,Paid,Available,2026-04-05,2026-04-07,2026-04-11,2026-04-11,Delivered,No,On Time,No,No
+QC-00759,CUST-0020,2026-06-13,Fashion,83.13,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00760,CUST-0502,2026-01-19,Electronics,382.01,Paid,Available,2026-01-21,2026-01-22,2026-01-28,2026-01-28,Delivered,No,On Time,No,No
+QC-00761,CUST-0019,2026-03-07,Electronics,140.54,Paid,Available,2026-03-09,2026-03-10,2026-03-14,2026-03-14,Delivered,No,On Time,No,No
+QC-00762,CUST-0053,2026-03-29,Electronics,109.56,Paid,Limited,2026-04-02,2026-04-03,2026-04-08,2026-04-13,Delivered,No,Late,No,No
+QC-00763,CUST-0771,2026-06-13,Fashion,112.14,Paid,Available,2026-06-14,2026-06-16,2026-06-19,2026-06-19,Delivered,No,On Time,Yes,No
+QC-00764,CUST-0505,2026-06-05,Fashion,71.42,Paid,Available,2026-06-08,2026-06-09,2026-06-12,2026-06-15,Delivered,No,Late,No,No
+QC-00765,CUST-0225,2026-04-01,Fashion,99.35,Paid,Available,2026-04-02,2026-04-03,2026-04-06,2026-04-06,Delivered,No,On Time,No,Yes
+QC-00766,CUST-0383,2026-05-05,Electronics,314.22,Paid,Available,2026-05-06,2026-05-07,2026-05-11,2026-05-11,Delivered,No,On Time,No,No
+QC-00767,CUST-0038,2026-02-01,Everyday Products,93.87,Paid,Limited,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00768,CUST-0538,2026-04-17,Home Appliances,78.06,Paid,Available,2026-04-18,2026-04-19,2026-04-23,2026-04-23,Delivered,No,On Time,No,Yes
+QC-00769,CUST-0460,2026-01-05,Everyday Products,120.04,Pending,Available,2026-01-07,2026-01-07,2026-01-11,2026-01-14,Delivered,No,Late,No,No
+QC-00770,CUST-0431,2026-06-07,Electronics,114.25,Failed,Limited,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00771,CUST-0080,2026-06-13,Everyday Products,74.84,Paid,Available,2026-06-14,2026-06-14,2026-06-16,2026-06-18,Delivered,No,Late,Yes,No
+QC-00772,CUST-0313,2026-03-17,Electronics,88.7,Paid,Available,2026-03-18,2026-03-18,2026-03-23,2026-03-23,Delivered,No,On Time,No,No
+QC-00773,CUST-0245,2026-04-27,Everyday Products,41.92,Paid,Available,2026-04-29,2026-04-30,2026-05-03,2026-05-03,Delivered,No,On Time,No,No
+QC-00774,CUST-0086,2026-04-11,Home Appliances,59.72,Paid,Available,2026-04-12,2026-04-13,2026-04-16,2026-04-16,Delivered,No,On Time,Yes,Yes
+QC-00775,CUST-0006,2026-03-05,Electronics,325.0,Paid,Available,2026-03-07,2026-03-08,2026-03-10,2026-03-13,Delivered,No,Late,No,No
+QC-00776,CUST-0030,2026-04-14,Fashion,38.23,Paid,Available,2026-04-16,2026-04-17,2026-04-20,2026-04-20,Delivered,No,On Time,No,Yes
+QC-00777,CUST-0040,2026-03-06,Fashion,257.05,Paid,Limited,2026-03-09,2026-03-11,2026-03-14,2026-03-14,Delivered,No,On Time,Yes,No
+QC-00778,CUST-0313,2026-06-22,Electronics,85.07,Paid,Available,2026-06-24,2026-06-25,2026-06-29,2026-06-29,Delivered,No,On Time,No,No
+QC-00779,CUST-0645,2026-03-06,Electronics,371.53,Paid,Available,2026-03-07,2026-03-08,2026-03-11,2026-03-11,Delivered,No,On Time,Yes,No
+QC-00780,CUST-0004,2026-06-18,Fashion,85.96,Paid,Available,2026-06-20,2026-06-21,2026-06-25,2026-06-25,Delivered,No,On Time,Yes,No
+QC-00781,CUST-0317,2026-05-16,Electronics,245.81,Paid,Available,2026-05-18,2026-05-19,2026-05-21,2026-05-22,Delivered,No,Late,No,No
+QC-00782,CUST-0774,2026-02-16,Fashion,100.49,Paid,Limited,2026-02-17,2026-02-18,2026-02-22,2026-02-22,Delivered,No,On Time,No,Yes
+QC-00783,CUST-0089,2026-02-06,Everyday Products,99.7,Paid,Available,2026-02-08,2026-02-09,2026-02-13,2026-02-14,Delivered,No,Late,No,No
+QC-00784,CUST-0505,2026-01-14,Everyday Products,86.49,Paid,Available,2026-01-15,2026-01-16,2026-01-20,2026-01-20,Delivered,No,On Time,No,Yes
+QC-00785,CUST-0346,2026-03-01,Electronics,191.77,Paid,Available,2026-03-03,2026-03-04,2026-03-07,2026-03-07,Delivered,No,On Time,No,No
+QC-00786,CUST-0183,2026-03-13,Home Appliances,69.97,Paid,Available,2026-03-14,2026-03-15,2026-03-19,2026-03-19,Delivered,No,On Time,No,Yes
+QC-00787,CUST-0046,2026-05-14,Fashion,26.3,Paid,Available,2026-05-15,2026-05-17,2026-05-21,2026-05-24,Delivered,No,Late,No,Yes
+QC-00788,CUST-0142,2026-03-10,Electronics,136.41,Pending,Limited,2026-03-13,2026-03-14,2026-03-19,2026-03-19,Delivered,No,On Time,No,No
+QC-00789,CUST-0451,2026-03-09,Everyday Products,66.59,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00790,CUST-0524,2026-04-06,Electronics,231.59,Paid,Available,2026-04-08,2026-04-09,2026-04-12,2026-04-12,Delivered,No,On Time,No,No
+QC-00791,CUST-0154,2026-02-02,Electronics,139.17,Paid,Available,2026-02-04,2026-02-05,2026-02-08,2026-02-08,Delivered,No,On Time,No,No
+QC-00792,CUST-0486,2026-05-20,Everyday Products,112.96,Paid,Available,2026-05-22,2026-05-23,2026-05-26,2026-05-29,Delivered,No,Late,No,Yes
+QC-00793,CUST-0348,2026-05-09,Electronics,202.62,Paid,Available,2026-05-12,2026-05-13,2026-05-17,2026-05-18,Delivered,No,Late,No,Yes
+QC-00794,CUST-0619,2026-03-05,Everyday Products,56.1,Paid,Available,2026-03-06,2026-03-07,2026-03-11,2026-03-11,Delivered,No,On Time,No,No
+QC-00795,CUST-0599,2026-01-10,Fashion,32.63,Paid,Available,2026-01-12,2026-01-13,2026-01-18,2026-01-18,Delivered,No,On Time,No,Yes
+QC-00796,CUST-0209,2026-06-13,Fashion,117.14,Paid,Available,2026-06-17,2026-06-17,2026-06-20,2026-06-23,Delivered,No,Late,No,No
+QC-00797,CUST-0753,2026-03-01,Electronics,210.88,Paid,Available,2026-03-03,2026-03-03,2026-03-06,2026-03-09,Delivered,No,Late,No,No
+QC-00798,CUST-0202,2026-01-27,Fashion,197.71,Paid,Available,2026-01-29,2026-01-30,2026-02-03,2026-02-03,Delivered,No,On Time,No,No
+QC-00799,CUST-0063,2026-03-28,Everyday Products,58.42,Paid,Available,2026-03-30,2026-04-01,2026-04-05,2026-04-05,Delivered,No,On Time,No,No
+QC-00800,CUST-0499,2026-04-12,Fashion,88.42,Pending,Available,2026-04-14,2026-04-15,2026-04-19,2026-04-19,Delivered,No,On Time,No,No
+QC-00801,CUST-0126,2026-01-26,Electronics,148.2,Pending,Limited,2026-01-28,2026-01-29,2026-02-02,2026-02-02,Delivered,No,On Time,No,No
+QC-00802,CUST-0572,2026-03-02,Home Appliances,93.71,Paid,Available,2026-03-04,2026-03-06,2026-03-08,2026-03-08,Delivered,No,On Time,No,No
+QC-00803,CUST-0139,2026-02-20,Electronics,439.33,Paid,Available,2026-02-21,2026-02-22,2026-02-27,2026-02-28,Delivered,No,Late,No,Yes
+QC-00804,CUST-0300,2026-01-27,Electronics,200.15,Paid,Available,2026-01-29,2026-01-30,2026-02-01,2026-02-01,Delivered,No,On Time,No,No
+QC-00805,CUST-0024,2026-06-13,Everyday Products,94.97,Paid,Available,2026-06-14,2026-06-15,2026-06-19,2026-06-19,Delivered,No,On Time,No,No
+QC-00806,CUST-0483,2026-05-10,Everyday Products,77.64,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00807,CUST-0322,2026-02-27,Home Appliances,140.09,Paid,Available,2026-03-01,2026-03-02,2026-03-04,2026-03-04,Delivered,No,On Time,No,No
+QC-00808,CUST-0558,2026-03-28,Home Appliances,55.68,Paid,Available,2026-04-01,2026-04-02,2026-04-08,2026-04-08,Delivered,No,On Time,No,Yes
+QC-00809,CUST-0058,2026-01-12,Home Appliances,72.76,Paid,Available,2026-01-15,2026-01-16,2026-01-19,2026-01-20,Delivered,No,Late,No,No
+QC-00810,CUST-0405,2026-05-01,Everyday Products,75.62,Paid,Available,2026-05-03,2026-05-04,2026-05-08,2026-05-08,Delivered,No,On Time,No,No
+QC-00811,CUST-0338,2026-04-21,Fashion,185.21,Paid,Available,2026-04-24,2026-04-25,2026-05-01,2026-05-02,Delivered,No,Late,No,No
+QC-00812,CUST-0405,2026-01-12,Electronics,132.18,Paid,Available,2026-01-13,2026-01-14,2026-01-18,2026-01-18,Delivered,No,On Time,No,Yes
+QC-00813,CUST-0531,2026-03-24,Everyday Products,110.19,Paid,Limited,2026-03-25,2026-03-26,2026-03-31,2026-03-31,Delivered,No,On Time,No,No
+QC-00814,CUST-0325,2026-06-10,Fashion,30.2,Paid,Available,2026-06-13,2026-06-14,2026-06-19,2026-06-22,Delivered,No,Late,No,No
+QC-00815,CUST-0201,2026-02-09,Everyday Products,106.5,Paid,Available,2026-02-11,2026-02-12,2026-02-16,2026-02-16,Delivered,No,On Time,No,Yes
+QC-00816,CUST-0562,2026-06-07,Home Appliances,41.38,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00817,CUST-0142,2026-01-27,Electronics,174.68,Paid,Available,2026-01-29,2026-01-30,2026-02-02,2026-02-02,Delivered,No,On Time,No,No
+QC-00818,CUST-0122,2026-05-02,Home Appliances,57.27,Paid,Available,2026-05-05,2026-05-06,2026-05-10,2026-05-10,Delivered,No,On Time,No,No
+QC-00819,CUST-0701,2026-06-21,Everyday Products,153.24,Paid,Available,2026-06-22,2026-06-23,2026-06-29,2026-06-29,Delivered,No,On Time,Yes,No
+QC-00820,CUST-0230,2026-01-07,Fashion,75.0,Paid,Limited,2026-01-11,2026-01-12,2026-01-14,2026-01-15,Delivered,No,Late,No,No
+QC-00821,CUST-0156,2026-04-25,Everyday Products,119.89,Paid,Limited,2026-04-26,2026-04-26,2026-04-30,2026-05-01,Delivered,No,Late,No,Yes
+QC-00822,CUST-0587,2026-05-03,Fashion,40.25,Paid,Available,2026-05-04,2026-05-05,2026-05-10,2026-05-10,Delivered,No,On Time,Yes,No
+QC-00823,CUST-0675,2026-04-19,Electronics,435.85,Paid,Available,2026-04-21,2026-04-22,2026-04-26,2026-04-26,Delivered,No,On Time,No,No
+QC-00824,CUST-0016,2026-02-16,Fashion,142.25,Paid,Available,2026-02-18,2026-02-20,2026-02-26,2026-02-27,Delivered,No,Late,No,No
+QC-00825,CUST-0722,2026-05-24,Fashion,81.58,Paid,Available,2026-05-28,2026-05-29,2026-06-01,2026-06-01,Delivered,No,On Time,No,No
+QC-00826,CUST-0159,2026-04-24,Home Appliances,63.99,Paid,Limited,2026-04-26,2026-04-27,2026-04-30,2026-05-01,Delivered,No,Late,No,No
+QC-00827,CUST-0765,2026-06-06,Electronics,172.25,Paid,Available,2026-06-08,2026-06-10,2026-06-16,2026-06-17,Delivered,No,Late,No,Yes
+QC-00828,CUST-0140,2026-05-28,Home Appliances,81.97,Paid,Available,2026-05-29,2026-05-30,2026-06-04,2026-06-04,Delivered,No,On Time,No,No
+QC-00829,CUST-0168,2026-05-22,Everyday Products,65.62,Paid,Available,2026-05-26,2026-05-26,2026-05-30,2026-05-30,Delivered,No,On Time,No,No
+QC-00830,CUST-0479,2026-01-09,Fashion,75.85,Paid,Available,2026-01-10,2026-01-11,2026-01-16,2026-01-17,Delivered,No,Late,No,Yes
+QC-00831,CUST-0700,2026-05-23,Electronics,311.73,Paid,Available,2026-05-25,2026-05-26,2026-05-28,2026-05-29,Delivered,No,Late,No,No
+QC-00832,CUST-0046,2026-05-07,Home Appliances,78.71,Paid,Available,2026-05-11,2026-05-12,2026-05-14,2026-05-14,Delivered,No,On Time,No,No
+QC-00833,CUST-0062,2026-05-18,Everyday Products,77.34,Paid,Available,2026-05-20,2026-05-21,2026-05-27,2026-05-27,Delivered,No,On Time,No,No
+QC-00834,CUST-0556,2026-04-22,Electronics,104.67,Paid,Available,2026-04-24,2026-04-25,2026-04-28,2026-05-01,Delivered,No,Late,No,No
+QC-00835,CUST-0012,2026-02-04,Everyday Products,86.32,Paid,Available,2026-02-06,2026-02-08,2026-02-10,2026-02-10,Delivered,No,On Time,No,Yes
+QC-00836,CUST-0124,2026-03-08,Home Appliances,79.05,Paid,Limited,2026-03-09,2026-03-11,2026-03-16,2026-03-16,Delivered,No,On Time,Yes,No
+QC-00837,CUST-0549,2026-06-11,Everyday Products,187.12,Paid,Available,2026-06-14,2026-06-15,2026-06-19,2026-06-21,Delivered,No,Late,No,No
+QC-00838,CUST-0108,2026-02-17,Electronics,70.96,Paid,Available,2026-02-21,2026-02-22,2026-02-26,2026-02-28,Delivered,No,Late,No,No
+QC-00839,CUST-0237,2026-02-08,Fashion,51.83,Failed,Available,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00840,CUST-0352,2026-04-15,Fashion,24.98,Paid,Available,2026-04-18,2026-04-19,2026-04-23,2026-04-23,Delivered,No,On Time,No,Yes
+QC-00841,CUST-0394,2026-04-02,Fashion,132.96,Paid,Available,2026-04-04,2026-04-05,2026-04-11,2026-04-11,Delivered,No,On Time,Yes,No
+QC-00842,CUST-0763,2026-06-03,Home Appliances,164.17,Paid,Available,2026-06-06,2026-06-07,2026-06-13,2026-06-13,Delivered,No,On Time,No,No
+QC-00843,CUST-0747,2026-03-10,Everyday Products,116.3,Paid,Available,2026-03-13,2026-03-15,2026-03-18,2026-03-20,Delivered,No,Late,No,No
+QC-00844,CUST-0661,2026-04-11,Fashion,68.39,Pending,Available,2026-04-13,2026-04-15,2026-04-18,2026-04-18,Delivered,No,On Time,No,No
+QC-00845,CUST-0539,2026-01-18,Everyday Products,178.78,Paid,Available,2026-01-20,2026-01-21,2026-01-24,2026-01-24,Delivered,No,On Time,Yes,No
+QC-00846,CUST-0406,2026-04-26,Fashion,315.72,Paid,Limited,2026-04-28,2026-04-29,2026-05-01,2026-05-02,Delivered,No,Late,Yes,No
+QC-00847,CUST-0137,2026-04-24,Electronics,236.41,Paid,Limited,2026-04-27,2026-04-28,2026-05-01,2026-05-01,Delivered,No,On Time,No,Yes
+QC-00848,CUST-0705,2026-02-25,Electronics,200.79,Paid,Available,2026-02-27,2026-02-28,2026-03-02,2026-03-02,Delivered,No,On Time,Yes,No
+QC-00849,CUST-0644,2026-01-05,Everyday Products,102.91,Paid,Available,2026-01-06,2026-01-07,2026-01-09,2026-01-12,Delivered,No,Late,No,Yes
+QC-00850,CUST-0180,2026-06-12,Electronics,107.8,Paid,Available,2026-06-14,2026-06-15,2026-06-21,2026-06-21,Delivered,No,On Time,No,No
+QC-00851,CUST-0195,2026-03-22,Electronics,130.63,Paid,Available,2026-03-26,2026-03-26,2026-03-29,2026-03-29,Delivered,No,On Time,No,No
+QC-00852,CUST-0412,2026-03-28,Home Appliances,87.76,Paid,Available,2026-03-29,2026-03-30,2026-04-02,2026-04-02,Delivered,No,On Time,No,Yes
+QC-00853,CUST-0467,2026-05-06,Electronics,93.82,Paid,Available,2026-05-09,2026-05-10,2026-05-15,2026-05-15,Delivered,No,On Time,No,No
+QC-00854,CUST-0021,2026-04-17,Electronics,183.22,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00855,CUST-0132,2026-06-09,Fashion,195.36,Paid,Available,2026-06-12,2026-06-13,2026-06-15,2026-06-15,Delivered,No,On Time,No,No
+QC-00856,CUST-0557,2026-04-01,Fashion,57.79,Paid,Available,2026-04-05,2026-04-06,2026-04-09,2026-04-09,Delivered,No,On Time,No,No
+QC-00857,CUST-0707,2026-06-28,Everyday Products,218.29,Paid,Available,2026-06-30,2026-07-01,2026-07-04,2026-07-04,Delivered,No,On Time,No,No
+QC-00858,CUST-0616,2026-01-06,Everyday Products,119.35,Paid,Available,2026-01-07,2026-01-08,2026-01-10,2026-01-10,Delivered,No,On Time,Yes,No
+QC-00859,CUST-0210,2026-04-07,Home Appliances,45.47,Paid,Available,2026-04-08,2026-04-09,2026-04-13,2026-04-13,Delivered,No,On Time,Yes,No
+QC-00860,CUST-0227,2026-04-10,Home Appliances,90.72,Paid,Available,2026-04-12,2026-04-12,2026-04-18,2026-04-18,Delivered,No,On Time,No,No
+QC-00861,CUST-0503,2026-03-08,Fashion,170.22,Paid,Available,2026-03-11,2026-03-12,2026-03-15,2026-03-15,Delivered,No,On Time,No,No
+QC-00862,CUST-0405,2026-05-08,Home Appliances,43.23,Paid,Available,2026-05-10,2026-05-11,2026-05-13,2026-05-14,Delivered,No,Late,Yes,No
+QC-00863,CUST-0329,2026-02-28,Home Appliances,24.54,Paid,Available,2026-03-02,2026-03-03,2026-03-07,2026-03-07,Delivered,No,On Time,No,Yes
+QC-00864,CUST-0068,2026-06-16,Electronics,150.67,Pending,Available,2026-06-18,2026-06-20,2026-06-24,2026-06-24,Delivered,No,On Time,No,No
+QC-00865,CUST-0765,2026-01-01,Fashion,44.98,Paid,Available,2026-01-05,2026-01-06,2026-01-09,2026-01-09,Delivered,No,On Time,No,Yes
+QC-00866,CUST-0123,2026-05-31,Home Appliances,143.03,Paid,Available,2026-06-03,2026-06-04,2026-06-07,2026-06-08,Delivered,No,Late,No,No
+QC-00867,CUST-0749,2026-06-08,Electronics,179.69,Paid,Available,2026-06-10,2026-06-11,2026-06-14,2026-06-14,Delivered,No,On Time,No,Yes
+QC-00868,CUST-0447,2026-02-10,Electronics,153.38,Paid,Available,2026-02-12,2026-02-13,2026-02-17,2026-02-19,Delivered,No,Late,No,No
+QC-00869,CUST-0737,2026-03-11,Fashion,195.34,Paid,Available,2026-03-15,2026-03-16,2026-03-20,2026-03-23,Delivered,No,Late,No,No
+QC-00870,CUST-0073,2026-03-20,Everyday Products,107.07,Paid,Available,2026-03-23,2026-03-24,2026-03-28,2026-03-28,Delivered,No,On Time,No,No
+QC-00871,CUST-0075,2026-05-03,Everyday Products,143.05,Paid,Available,2026-05-04,2026-05-04,2026-05-10,2026-05-12,Delivered,No,Late,No,No
+QC-00872,CUST-0174,2026-05-08,Electronics,100.6,Paid,Available,2026-05-09,2026-05-09,2026-05-13,2026-05-13,Delivered,No,On Time,No,No
+QC-00873,CUST-0232,2026-01-29,Home Appliances,49.17,Paid,Available,2026-01-30,2026-01-31,2026-02-06,2026-02-06,Delivered,No,On Time,No,No
+QC-00874,CUST-0075,2026-02-18,Fashion,104.08,Pending,Limited,2026-02-20,2026-02-21,2026-02-25,2026-02-28,Delivered,No,Late,No,No
+QC-00875,CUST-0347,2026-04-10,Everyday Products,49.92,Paid,Available,2026-04-11,2026-04-12,2026-04-17,2026-04-19,Delivered,No,Late,No,No
+QC-00876,CUST-0037,2026-04-08,Home Appliances,77.78,Paid,Available,2026-04-09,2026-04-11,2026-04-15,2026-04-15,Delivered,No,On Time,No,No
+QC-00877,CUST-0559,2026-01-01,Everyday Products,75.28,Paid,Available,2026-01-03,2026-01-03,2026-01-07,2026-01-07,Delivered,No,On Time,No,No
+QC-00878,CUST-0108,2026-05-30,Electronics,72.95,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00879,CUST-0260,2026-06-17,Home Appliances,45.65,Paid,Available,2026-06-19,2026-06-19,2026-06-22,2026-06-23,Delivered,No,Late,No,No
+QC-00880,CUST-0111,2026-05-12,Fashion,60.56,Paid,Available,2026-05-16,2026-05-17,2026-05-21,2026-05-23,Delivered,No,Late,No,No
+QC-00881,CUST-0079,2026-05-02,Everyday Products,129.88,Paid,Available,2026-05-04,2026-05-05,2026-05-09,2026-05-09,Delivered,No,On Time,No,No
+QC-00882,CUST-0200,2026-05-09,Electronics,225.01,Paid,Available,2026-05-10,2026-05-12,2026-05-18,2026-05-18,Delivered,No,On Time,Yes,No
+QC-00883,CUST-0149,2026-06-20,Electronics,134.67,Paid,Available,2026-06-22,2026-06-23,2026-06-25,2026-06-25,Delivered,No,On Time,No,No
+QC-00884,CUST-0360,2026-06-23,Fashion,72.66,Paid,Available,2026-06-25,2026-06-26,2026-06-30,2026-07-01,Delivered,No,Late,No,No
+QC-00885,CUST-0161,2026-02-20,Electronics,86.87,Pending,Available,2026-02-22,2026-02-23,2026-02-25,2026-02-25,Delivered,No,On Time,No,No
+QC-00886,CUST-0363,2026-02-21,Electronics,183.13,Paid,Available,2026-02-23,2026-02-25,2026-02-28,2026-02-28,Delivered,No,On Time,No,No
+QC-00887,CUST-0002,2026-05-01,Fashion,56.86,Paid,Available,2026-05-03,2026-05-04,2026-05-08,2026-05-08,Delivered,No,On Time,Yes,No
+QC-00888,CUST-0736,2026-06-08,Home Appliances,66.44,Pending,Available,2026-06-11,2026-06-12,2026-06-16,2026-06-16,Delivered,No,On Time,Yes,No
+QC-00889,CUST-0087,2026-01-08,Electronics,154.06,Paid,Available,2026-01-10,2026-01-11,2026-01-14,2026-01-14,Delivered,No,On Time,Yes,No
+QC-00890,CUST-0545,2026-01-14,Home Appliances,56.34,Paid,Available,2026-01-17,2026-01-19,2026-01-22,2026-01-22,Delivered,No,On Time,No,No
+QC-00891,CUST-0616,2026-01-01,Fashion,70.91,Paid,Available,2026-01-05,2026-01-05,2026-01-10,2026-01-11,Delivered,No,Late,Yes,No
+QC-00892,CUST-0120,2026-02-13,Home Appliances,90.43,Paid,Available,2026-02-15,2026-02-16,2026-02-19,2026-02-20,Delivered,No,Late,No,Yes
+QC-00893,CUST-0296,2026-04-03,Fashion,79.85,Paid,Available,2026-04-05,2026-04-05,2026-04-10,2026-04-10,Delivered,No,On Time,Yes,No
+QC-00894,CUST-0582,2026-02-17,Electronics,253.42,Failed,Available,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00895,CUST-0542,2026-05-09,Electronics,127.43,Paid,Available,2026-05-12,2026-05-14,2026-05-16,2026-05-18,Delivered,No,Late,No,No
+QC-00896,CUST-0522,2026-03-11,Fashion,103.98,Pending,Limited,2026-03-13,2026-03-15,2026-03-20,2026-03-21,Delivered,No,Late,No,Yes
+QC-00897,CUST-0756,2026-02-15,Everyday Products,106.5,Paid,Available,2026-02-17,2026-02-18,2026-02-23,2026-02-25,Delivered,No,Late,No,No
+QC-00898,CUST-0233,2026-02-13,Electronics,237.74,Paid,Available,2026-02-15,2026-02-16,2026-02-21,2026-02-21,Delivered,No,On Time,Yes,No
+QC-00899,CUST-0136,2026-03-25,Home Appliances,35.38,Paid,Available,2026-03-28,2026-03-29,2026-04-01,2026-04-02,Delivered,No,Late,No,No
+QC-00900,CUST-0738,2026-01-25,Electronics,72.49,Paid,Available,2026-01-26,2026-01-26,2026-01-29,2026-01-29,Delivered,No,On Time,No,Yes
+QC-00901,CUST-0190,2026-01-14,Fashion,107.37,Paid,Available,2026-01-15,2026-01-16,2026-01-18,2026-01-18,Delivered,No,On Time,No,No
+QC-00902,CUST-0222,2026-01-10,Fashion,212.02,Paid,Available,2026-01-13,2026-01-14,2026-01-19,2026-01-19,Delivered,No,On Time,Yes,No
+QC-00903,CUST-0210,2026-06-02,Everyday Products,38.12,Paid,Available,2026-06-04,2026-06-05,2026-06-09,2026-06-09,Delivered,No,On Time,No,No
+QC-00904,CUST-0546,2026-03-06,Everyday Products,50.79,Paid,Available,2026-03-08,2026-03-09,2026-03-12,2026-03-12,Delivered,No,On Time,No,No
+QC-00905,CUST-0498,2026-03-14,Everyday Products,47.22,Pending,Available,2026-03-17,2026-03-18,2026-03-22,2026-03-24,Delivered,No,Late,Yes,No
+QC-00906,CUST-0048,2026-06-18,Everyday Products,62.07,Paid,Available,2026-06-20,2026-06-21,2026-06-24,2026-06-25,Delivered,No,Late,No,Yes
+QC-00907,CUST-0731,2026-06-18,Home Appliances,150.7,Paid,Available,2026-06-19,2026-06-20,2026-06-23,2026-06-24,Delivered,No,Late,No,No
+QC-00908,CUST-0176,2026-01-12,Electronics,97.1,Paid,Limited,2026-01-16,2026-01-17,2026-01-21,2026-01-22,Delivered,No,Late,Yes,No
+QC-00909,CUST-0533,2026-04-14,Home Appliances,251.48,Paid,Limited,2026-04-16,2026-04-17,2026-04-19,2026-04-20,Delivered,No,Late,Yes,No
+QC-00910,CUST-0156,2026-05-12,Home Appliances,156.18,Paid,Limited,2026-05-13,2026-05-14,2026-05-17,2026-05-17,Delivered,No,On Time,No,Yes
+QC-00911,CUST-0144,2026-06-29,Home Appliances,46.5,Paid,Available,2026-06-30,2026-06-30,2026-07-04,2026-07-04,Delivered,No,On Time,No,No
+QC-00912,CUST-0073,2026-03-16,Everyday Products,186.59,Paid,Limited,2026-03-18,2026-03-19,2026-03-21,2026-03-22,Delivered,No,Late,No,No
+QC-00913,CUST-0629,2026-03-07,Fashion,64.41,Paid,Available,2026-03-09,2026-03-10,2026-03-12,2026-03-12,Delivered,No,On Time,No,No
+QC-00914,CUST-0750,2026-02-06,Everyday Products,81.21,Paid,Limited,2026-02-09,2026-02-10,2026-02-13,2026-02-13,Delivered,No,On Time,No,No
+QC-00915,CUST-0414,2026-05-19,Everyday Products,127.97,Paid,Available,2026-05-20,2026-05-21,2026-05-24,2026-05-24,Delivered,No,On Time,No,No
+QC-00916,CUST-0767,2026-03-04,Everyday Products,159.9,Paid,Limited,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00917,CUST-0091,2026-01-04,Everyday Products,134.45,Pending,Available,2026-01-06,2026-01-07,2026-01-10,2026-01-12,Delivered,No,Late,No,Yes
+QC-00918,CUST-0628,2026-03-04,Fashion,52.19,Paid,Available,2026-03-05,2026-03-06,2026-03-11,2026-03-11,Delivered,No,On Time,No,No
+QC-00919,CUST-0401,2026-06-24,Fashion,49.39,Paid,Available,2026-06-26,2026-06-27,2026-07-02,2026-07-02,Delivered,No,On Time,No,No
+QC-00920,CUST-0678,2026-04-12,Electronics,126.46,Paid,Available,2026-04-14,2026-04-15,2026-04-18,2026-04-20,Delivered,No,Late,No,No
+QC-00921,CUST-0349,2026-04-09,Home Appliances,65.61,Paid,Available,2026-04-10,2026-04-11,2026-04-16,2026-04-16,Delivered,No,On Time,No,Yes
+QC-00922,CUST-0292,2026-03-09,Electronics,80.03,Paid,Available,2026-03-12,2026-03-14,2026-03-20,2026-03-22,Delivered,No,Late,No,Yes
+QC-00923,CUST-0374,2026-05-20,Everyday Products,84.42,Paid,Available,2026-05-21,2026-05-23,2026-05-26,2026-05-26,Delivered,No,On Time,No,No
+QC-00924,CUST-0012,2026-03-23,Everyday Products,51.55,Pending,Available,2026-03-25,2026-03-26,2026-03-29,2026-03-30,Delivered,No,Late,No,No
+QC-00925,CUST-0050,2026-03-28,Everyday Products,89.5,Paid,Available,2026-03-31,2026-04-01,2026-04-06,2026-04-06,Delivered,No,On Time,Yes,No
+QC-00926,CUST-0438,2026-02-13,Home Appliances,102.09,Paid,Available,2026-02-16,2026-02-17,2026-02-21,2026-02-22,Delivered,No,Late,No,No
+QC-00927,CUST-0713,2026-05-27,Home Appliances,217.65,Paid,Available,2026-05-30,2026-05-31,2026-06-04,2026-06-07,Delivered,No,Late,No,No
+QC-00928,CUST-0234,2026-01-21,Fashion,24.95,Paid,Available,2026-01-22,2026-01-23,2026-01-29,2026-01-29,Delivered,No,On Time,No,No
+QC-00929,CUST-0522,2026-05-25,Fashion,30.97,Paid,Available,2026-05-26,2026-05-27,2026-06-02,2026-06-02,Delivered,No,On Time,No,Yes
+QC-00930,CUST-0690,2026-01-13,Everyday Products,162.71,Paid,Limited,2026-01-15,2026-01-16,2026-01-19,2026-01-19,Delivered,No,On Time,Yes,No
+QC-00931,CUST-0399,2026-05-07,Fashion,80.86,Paid,Available,2026-05-09,2026-05-11,2026-05-14,2026-05-16,Delivered,No,Late,No,No
+QC-00932,CUST-0476,2026-03-08,Everyday Products,123.17,Paid,Available,2026-03-10,2026-03-11,2026-03-13,2026-03-13,Delivered,No,On Time,No,Yes
+QC-00933,CUST-0775,2026-03-19,Electronics,68.2,Paid,Limited,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00934,CUST-0289,2026-04-28,Everyday Products,182.22,Paid,Available,2026-04-30,2026-05-01,2026-05-07,2026-05-07,Delivered,No,On Time,No,No
+QC-00935,CUST-0294,2026-04-10,Home Appliances,65.29,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00936,CUST-0613,2026-06-15,Everyday Products,151.68,Paid,Available,2026-06-17,2026-06-17,2026-06-20,2026-06-20,Delivered,No,On Time,Yes,No
+QC-00937,CUST-0046,2026-05-01,Home Appliances,66.09,Paid,Available,2026-05-03,2026-05-04,2026-05-08,2026-05-08,Delivered,No,On Time,No,No
+QC-00938,CUST-0471,2026-03-20,Fashion,233.77,Pending,Available,2026-03-23,2026-03-24,2026-03-29,2026-03-29,Delivered,No,On Time,No,Yes
+QC-00939,CUST-0028,2026-01-04,Fashion,68.9,Paid,Available,2026-01-07,2026-01-07,2026-01-12,2026-01-14,Delivered,No,Late,No,No
+QC-00940,CUST-0428,2026-05-10,Home Appliances,61.17,Pending,Available,2026-05-11,2026-05-12,2026-05-16,2026-05-16,Delivered,No,On Time,No,No
+QC-00941,CUST-0131,2026-02-08,Fashion,105.58,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00942,CUST-0399,2026-06-10,Everyday Products,44.19,Paid,Available,2026-06-12,2026-06-13,2026-06-16,2026-06-18,Delivered,No,Late,No,No
+QC-00943,CUST-0489,2026-05-26,Electronics,175.73,Paid,Available,2026-05-27,2026-05-28,2026-06-01,2026-06-01,Delivered,No,On Time,No,Yes
+QC-00944,CUST-0399,2026-04-26,Home Appliances,56.9,Paid,Available,2026-04-28,2026-04-29,2026-05-03,2026-05-05,Delivered,No,Late,No,No
+QC-00945,CUST-0363,2026-02-22,Everyday Products,55.04,Paid,Available,2026-02-24,2026-02-25,2026-02-28,2026-03-01,Delivered,No,Late,No,No
+QC-00946,CUST-0419,2026-04-28,Electronics,364.76,Paid,Available,2026-04-29,2026-04-30,2026-05-04,2026-05-07,Delivered,No,Late,Yes,No
+QC-00947,CUST-0560,2026-06-18,Home Appliances,57.92,Paid,Available,2026-06-20,2026-06-21,2026-06-25,2026-06-25,Delivered,No,On Time,Yes,No
+QC-00948,CUST-0512,2026-03-28,Electronics,67.45,Paid,Available,2026-03-30,2026-04-01,2026-04-03,2026-04-03,Delivered,No,On Time,No,No
+QC-00949,CUST-0255,2026-03-27,Fashion,67.89,Paid,Limited,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00950,CUST-0176,2026-05-18,Everyday Products,56.13,Paid,Available,2026-05-20,2026-05-20,2026-05-25,2026-05-25,Delivered,No,On Time,Yes,Yes
+QC-00951,CUST-0035,2026-06-13,Fashion,134.8,Paid,Available,2026-06-16,2026-06-17,2026-06-21,2026-06-22,Delivered,No,Late,No,No
+QC-00952,CUST-0420,2026-06-12,Everyday Products,44.56,Paid,Available,2026-06-13,2026-06-14,2026-06-16,2026-06-16,Delivered,No,On Time,No,No
+QC-00953,CUST-0255,2026-01-29,Home Appliances,31.71,Paid,Available,2026-01-31,2026-02-01,2026-02-04,2026-02-06,Delivered,No,Late,No,No
+QC-00954,CUST-0091,2026-02-22,Everyday Products,46.33,Pending,Available,2026-02-26,2026-02-28,2026-03-03,2026-03-05,Delivered,No,Late,Yes,Yes
+QC-00955,CUST-0007,2026-04-13,Electronics,101.9,Paid,Available,2026-04-16,2026-04-17,2026-04-19,2026-04-20,Delivered,No,Late,No,No
+QC-00956,CUST-0583,2026-03-03,Electronics,273.88,Paid,Available,2026-03-05,2026-03-06,2026-03-09,2026-03-11,Delivered,No,Late,No,No
+QC-00957,CUST-0418,2026-05-14,Everyday Products,94.24,Paid,Available,2026-05-18,2026-05-20,2026-05-23,2026-05-23,Delivered,No,On Time,No,No
+QC-00958,CUST-0031,2026-06-05,Electronics,188.76,Paid,Available,2026-06-06,2026-06-07,2026-06-09,2026-06-09,Delivered,No,On Time,No,No
+QC-00959,CUST-0776,2026-06-22,Fashion,74.56,Paid,Available,2026-06-24,2026-06-25,2026-06-30,2026-06-30,Delivered,No,On Time,No,No
+QC-00960,CUST-0172,2026-04-30,Fashion,42.86,Paid,Available,2026-05-02,2026-05-03,2026-05-07,2026-05-07,Delivered,No,On Time,No,No
+QC-00961,CUST-0506,2026-02-16,Electronics,116.24,Paid,Available,2026-02-18,2026-02-19,2026-02-23,2026-02-25,Delivered,No,Late,No,Yes
+QC-00962,CUST-0090,2026-02-19,Electronics,172.86,Paid,Available,2026-02-21,2026-02-22,2026-02-27,2026-02-27,Delivered,No,On Time,No,No
+QC-00963,CUST-0632,2026-04-02,Everyday Products,111.43,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00964,CUST-0633,2026-06-21,Fashion,48.91,Paid,Available,2026-06-23,2026-06-24,2026-06-28,2026-07-01,Delivered,No,Late,No,No
+QC-00965,CUST-0320,2026-05-10,Home Appliances,70.24,Paid,Available,2026-05-11,2026-05-12,2026-05-15,2026-05-15,Delivered,No,On Time,Yes,No
+QC-00966,CUST-0529,2026-06-02,Fashion,111.81,Paid,Limited,2026-06-04,2026-06-06,2026-06-10,2026-06-10,Delivered,No,On Time,No,No
+QC-00967,CUST-0053,2026-05-21,Fashion,102.19,Paid,Available,2026-05-23,2026-05-24,2026-05-26,2026-05-27,Delivered,No,Late,No,No
+QC-00968,CUST-0752,2026-04-03,Everyday Products,47.13,Paid,Available,2026-04-05,2026-04-06,2026-04-11,2026-04-11,Delivered,No,On Time,No,No
+QC-00969,CUST-0284,2026-06-01,Fashion,49.04,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,Yes
+QC-00970,CUST-0479,2026-02-13,Home Appliances,158.45,Paid,Limited,2026-02-15,2026-02-16,2026-02-21,2026-02-22,Delivered,No,Late,No,No
+QC-00971,CUST-0280,2026-04-12,Everyday Products,86.67,Pending,Available,2026-04-15,2026-04-16,2026-04-18,2026-04-18,Delivered,No,On Time,No,No
+QC-00972,CUST-0395,2026-06-28,Everyday Products,82.15,Paid,Available,2026-06-30,2026-07-01,2026-07-03,2026-07-06,Delivered,No,Late,Yes,No
+QC-00973,CUST-0216,2026-03-04,Home Appliances,99.1,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,No,No
+QC-00974,CUST-0644,2026-06-17,Fashion,46.63,Pending,Available,2026-06-18,2026-06-19,2026-06-24,2026-06-24,Delivered,No,On Time,No,Yes
+QC-00975,CUST-0116,2026-05-20,Fashion,140.96,Paid,Available,2026-05-22,2026-05-23,2026-05-27,2026-05-27,Delivered,No,On Time,Yes,No
+QC-00976,CUST-0716,2026-06-02,Everyday Products,89.86,Paid,Available,2026-06-06,2026-06-08,2026-06-11,2026-06-11,Delivered,No,On Time,No,No
+QC-00977,CUST-0451,2026-03-09,Everyday Products,93.18,Paid,Available,2026-03-12,2026-03-13,2026-03-18,2026-03-21,Delivered,No,Late,No,No
+QC-00978,CUST-0611,2026-02-01,Everyday Products,79.81,Paid,Available,2026-02-03,2026-02-04,2026-02-08,2026-02-13,Delivered,No,Late,Yes,No
+QC-00979,CUST-0087,2026-05-05,Fashion,18.09,Paid,Available,2026-05-09,2026-05-11,2026-05-13,2026-05-13,Delivered,No,On Time,No,No
+QC-00980,CUST-0094,2026-02-16,Home Appliances,192.58,Pending,Available,2026-02-19,2026-02-20,2026-02-25,2026-02-26,Delivered,No,Late,No,No
+QC-00981,CUST-0222,2026-04-08,Home Appliances,67.19,Paid,Available,2026-04-10,2026-04-11,2026-04-16,2026-04-19,Delivered,No,Late,No,No
+QC-00982,CUST-0307,2026-06-27,Home Appliances,99.15,Paid,Available,2026-06-30,2026-06-30,2026-07-04,2026-07-09,Delivered,No,Late,No,Yes
+QC-00983,CUST-0658,2026-04-26,Everyday Products,76.21,Pending,Available,2026-04-29,2026-04-30,2026-05-04,2026-05-04,Delivered,No,On Time,No,Yes
+QC-00984,CUST-0450,2026-05-22,Everyday Products,51.21,Paid,Available,2026-05-23,2026-05-24,2026-05-26,2026-05-26,Delivered,No,On Time,Yes,No
+QC-00985,CUST-0657,2026-03-21,Fashion,67.65,Paid,Available,2026-03-23,2026-03-24,2026-03-28,2026-03-28,Delivered,No,On Time,Yes,No
+QC-00986,CUST-0177,2026-06-13,Home Appliances,95.81,Paid,Available,2026-06-15,2026-06-16,2026-06-21,2026-06-21,Delivered,No,On Time,No,No
+QC-00987,CUST-0545,2026-04-05,Electronics,190.68,Paid,Available,2026-04-07,2026-04-08,2026-04-12,2026-04-12,Delivered,No,On Time,Yes,No
+QC-00988,CUST-0216,2026-02-05,Electronics,116.38,Paid,Unavailable,,,,,Cancelled,Yes,Not Applicable,Yes,No
+QC-00989,CUST-0173,2026-05-06,Fashion,80.09,Paid,Available,2026-05-07,2026-05-08,2026-05-13,2026-05-13,Delivered,No,On Time,No,No
+QC-00990,CUST-0131,2026-06-16,Electronics,110.13,Paid,Available,2026-06-17,2026-06-18,2026-06-22,2026-06-22,Delivered,No,On Time,No,Yes
+QC-00991,CUST-0723,2026-05-10,Everyday Products,72.88,Paid,Available,2026-05-11,2026-05-12,2026-05-14,2026-05-14,Delivered,No,On Time,No,No
+QC-00992,CUST-0523,2026-04-12,Everyday Products,200.19,Paid,Available,2026-04-13,2026-04-14,2026-04-17,2026-04-17,Delivered,No,On Time,No,No
+QC-00993,CUST-0605,2026-03-27,Everyday Products,80.25,Paid,Available,2026-03-28,2026-03-29,2026-04-03,2026-04-03,Delivered,No,On Time,No,Yes
+QC-00994,CUST-0171,2026-02-11,Fashion,78.34,Paid,Available,2026-02-13,2026-02-14,2026-02-19,2026-02-21,Delivered,No,Late,No,Yes
+QC-00995,CUST-0092,2026-02-24,Everyday Products,28.27,Paid,Available,2026-02-26,2026-02-27,2026-03-04,2026-03-06,Delivered,No,Late,No,Yes
+QC-00996,CUST-0539,2026-04-22,Fashion,74.12,Paid,Available,2026-04-24,2026-04-25,2026-04-29,2026-05-01,Delivered,No,Late,No,No
+QC-00997,CUST-0122,2026-06-13,Fashion,48.55,Pending,Available,2026-06-16,2026-06-18,2026-06-23,2026-06-25,Delivered,No,Late,No,No
+QC-00998,CUST-0579,2026-01-18,Fashion,57.79,Paid,Available,2026-01-22,2026-01-23,2026-01-26,2026-01-27,Delivered,No,Late,No,No
+QC-00999,CUST-0762,2026-01-25,Home Appliances,94.25,Paid,Available,2026-01-28,2026-01-29,2026-02-02,2026-02-02,Delivered,No,On Time,Yes,No
+QC-01000,CUST-0093,2026-01-09,Everyday Products,75.53,Paid,Available,2026-01-11,2026-01-12,2026-01-16,2026-01-16,Delivered,No,On Time,No,No

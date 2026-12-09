@@ -1,0 +1,20 @@
+flowchart TD
+    A([Start]) --> B[Customer places validated order]
+    B --> C[Payment and inventory validation]
+    C --> D{Available and paid?}
+    D -- No --> E[Exception workflow with customer option]
+    D -- Yes --> F[Warehouse work queue]
+    F --> G[Dispatch with tracking ID]
+    G --> H[Status service receives milestones]
+    H --> I{At-risk rule met?}
+    I -- Yes --> J[Alert owner and escalation]
+    I -- No --> K[Continue tracking]
+    J --> L[Resolution action]
+    L --> K
+    K --> M{Delivered?}
+    M -- Yes --> N[Confirmation and feedback]
+    M -- No, predicted late --> O[Proactive customer notification]
+    O --> P[Escalate if unresolved]
+    P --> M
+    N --> Q([End])
+    E --> Q

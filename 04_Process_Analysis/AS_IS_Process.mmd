@@ -1,0 +1,18 @@
+flowchart TD
+    A([Start]) --> B[Customer places order]
+    B --> C[Order validation - assumption]
+    C --> D[Payment confirmation]
+    D --> E[Inventory verification - assumption]
+    E --> F{Inventory available?}
+    F -- No --> G[Cancellation or exception handling]
+    F -- Yes --> H[Warehouse processing]
+    H --> I[Dispatch]
+    I --> J[In transit]
+    J --> K{Delivered by expected date?}
+    K -- Yes --> L[Delivery completed]
+    K -- No --> M[Late delivery exception - assumption]
+    M --> N[Customer support enquiry]
+    N --> O[Manual status update]
+    O --> P([End])
+    G --> P
+    L --> P
